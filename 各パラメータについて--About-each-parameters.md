@@ -59,7 +59,9 @@
 `The added collision can be edited on the preview screen`  
 
 # Teleport~
-- 1フレームにおけるSkeletalMeshComponentの移動・回転量が設定した値を超えた場合、その移動・回転を無視します
+- 1フレームにおけるSkeletalMeshComponentの移動・回転量が設定した値を超えた場合、その移動・回転を無視します  
+`If the amount of movement / rotation of SkeletalMeshComponent in one frame exceeds the set value, the movement / rotation is ignored`  
 
 # External Force
-- 重力や風の表現にお使い下さい
+- 重力や風の表現にお使い下さい  
+`You can use it to express gravity and wind`
