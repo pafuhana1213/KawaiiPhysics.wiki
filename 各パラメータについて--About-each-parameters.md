@@ -14,14 +14,18 @@
 
 # Physics Settings
 ## Physics Settings
-### Damiping
-- 物理挙動の減衰度合い。値が小さいほど、加速度を物理挙動に反映します
+### Damping
+- 物理挙動の減衰度合い。値が小さいほど、加速度を物理挙動に反映します  
+`Damping physical behavior. As the value is smaller, the acceleration is more reflected to the physical behavior`
 ### World Damping Location
-- Skeletal Mesh Componentのワールド座標系における移動量の反映度合い
+- Skeletal Mesh Componentのワールド座標系における移動量の反映度合い  
+`Degree of influence from movement in world coordinate system of Skeletal Mesh Component`
 ### World Damping Rotation
-- Skeletal Mesh Componentのワールド座標系における回転量の反映度合い
+- Skeletal Mesh Componentのワールド座標系における回転量の反映度合い  
+`Degree of influence from rotation in world coordinate system of Skeletal Mesh Component`
 ### Stiffness
-- 物理挙動の剛性度合い。値が大きいほど、元の形状を維持するようになります
+- 物理挙動の剛性度合い。値が大きいほど、元の形状を維持するようになります  
+S`tiffness of physical behavior.　As the value is larger, pre-physics shape is more respected`
 ### Radius
 - コリジョンの半径
 ### Limit Angle
