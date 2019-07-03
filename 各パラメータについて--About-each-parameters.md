@@ -41,16 +41,22 @@
 # Advanced Physics Settings
 ## Update Physics Settings in Game
 - このフラグが有効の場合、ゲーム中に動的にPhysics Settingsを更新できます。
-- 処理負荷を軽減したい場合は無効にしてください
+- 処理負荷を軽減したい場合は無効にしてください  
+`If this flag is enabled, you can dynamically update Physics Settings during the game`  
+`If you want to reduce cost, please disable this`  
 ## Dummy Bone Length
 - 0より大きい値が設定されている場合、末端のボーンにダミーボーンを追加します。
-- 値を変更することで、末端のボーンの回転度合いを調整することができます
+- 値を変更することで、末端のボーンの回転度合いを調整することができます  
+`Add a dummy bone to the end bone if a value greater than 0 is set`  
+`By changing the value, you can adjust the degree of rotation of the end bone`  
 ## Planar Constraint
-- 指定した軸に応じた平面上に各ボーンを固定します
-
+- 指定した軸に応じた平面上に各ボーンを固定します  
+`Fix each bone on the plane according to the specified axis`
 # ~ Limit
 - 物理挙動に使用する球・カプセル・平面コリジョンを追加できます。
-- 追加したコリジョンはプレビュー画面で編集できます
+- 追加したコリジョンはプレビュー画面で編集できます  
+`You can add sphere, capsule and plane collisions to use for physical behavior`  
+`The added collision can be edited on the preview screen`  
 
 # Teleport~
 - 1フレームにおけるSkeletalMeshComponentの移動・回転量が設定した値を超えた場合、その移動・回転を無視します
