@@ -1,12 +1,16 @@
 # Modify Target
 ## Root Bone
-- ここで指定したボーンとそれ以下のボーンを制御対象にします
+- ここで指定したボーンとそれ以下のボーンを制御対象にします  
+`Control the specified bone and the bones below it`
 ## Exclude Bones
-- ここで指定したボーンとそれ以下のボーンは制御対象にしません
+- ここで指定したボーンとそれ以下のボーンは制御対象にしません  
+`Do NOT control the specified bone and the bones below it`
 
 # Debug
 - デバッグ表示のON・OFF
-- 見づらい又はプレビュー画面でのクリックがし辛い場合は、これらのフラグを適切にON・OFFしてください
+- 見づらい又はプレビュー画面でのクリックがし辛い場合は、これらのフラグを適切にON・OFFしてください  
+`Debug display ON / OFF`  
+`If you are hard to see or a click on the preview viewport, use this`
 
 # Physics Settings
 ## Physics Settings
