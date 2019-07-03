@@ -25,11 +25,13 @@
 `Degree of influence from rotation in world coordinate system of Skeletal Mesh Component`
 ### Stiffness
 - 物理挙動の剛性度合い。値が大きいほど、元の形状を維持するようになります  
-S`tiffness of physical behavior.　As the value is larger, pre-physics shape is more respected`
+`Stiffness of physical behavior.　As the value is larger, pre-physics shape is more respected`
 ### Radius
-- コリジョンの半径
+- コリジョンの半径  
+`Radius of bone's collision`
 ### Limit Angle
-- 物理挙動による回転制限。適切に値を設定することで荒ぶりを防げます
+- 物理挙動による回転制限。適切に値を設定することで荒ぶりを防げます  
+`Rotational limitations in physical behavior. Setting the value properly can prevent rampage`
 ## ～ Curve
 - カーブアセットを用いて、各ボーンに適用されるPhysics Settingsの各パラメータを補正できます
 - 「RootBoneから特定のボーンまでの長さ / RootBoneから末端のボーンまでの長さ」(0.0~1.0)の値におけるカーブの値を各パラメータに乗算します
