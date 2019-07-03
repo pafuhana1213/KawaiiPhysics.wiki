@@ -34,7 +34,9 @@
 `Rotational limitations in physical behavior. Setting the value properly can prevent rampage`
 ## ～ Curve
 - カーブアセットを用いて、各ボーンに適用されるPhysics Settingsの各パラメータを補正できます
-- 「RootBoneから特定のボーンまでの長さ / RootBoneから末端のボーンまでの長さ」(0.0~1.0)の値におけるカーブの値を各パラメータに乗算します
+- 「RootBoneから特定のボーンまでの長さ / RootBoneから末端のボーンまでの長さ」(0.0~1.0)の値におけるカーブの値を各パラメータに乗算します  
+`Curve assets can be used to correct each parameter in Physics Settings applied to each bone`  
+`Multiply each parameter by the value of the curve at the value of "Length from RootBone to specific bone / Length from RootBone to end bone" (0.0 to 1.0)`
 
 # Advanced Physics Settings
 ## Update Physics Settings in Game
