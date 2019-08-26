@@ -63,5 +63,13 @@
 `If the amount of movement / rotation of SkeletalMeshComponent in one frame exceeds the set value, the movement / rotation is ignored`  
 
 # External Force
-- 重力や風の表現にお使い下さい  
-`You can use it to express gravity and wind`
+- 重力など表現にお使い下さい  
+`You can use it to express gravity`
+
+# Wind
+## Enable Wind
+- WindDirectionalSourceによる風の影響フラグ。NvClothやSpeedTreeと併用する用  
+`Influence flag by WindDirectionalSource. For use with NvCloth and SpeedTree`
+## Wind Scale
+- 風の影響度合いを調整  
+`Adjust wind influence by WindDirectionalSource`
