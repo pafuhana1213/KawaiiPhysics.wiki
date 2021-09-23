@@ -1,3 +1,8 @@
+## SCARLET NEXUS
+[![](https://img.youtube.com/vi/xWC2d0ZrOk4/0.jpg)](https://www.youtube.com/watch?v=xWC2d0ZrOk4)  
+公式サイト：https://snx.bn-ent.net/  
+SCARLET NEXUS &（C）BANDAI NAMCO Entertainment Inc.
+
 ## BLUE PROTOCOL クローズドβ テスト
 [![](https://img.youtube.com/vi/xtzsuQgSPsU/0.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)  
 公式サイト：https://blue-protocol.com/  
