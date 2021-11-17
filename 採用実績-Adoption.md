@@ -1,3 +1,8 @@
+## FINAL FANTASY VII THE FIRST SOLDIER
+[![](https://img.youtube.com/vi/VZ4pd8huTzk/0.jpg)](https://www.youtube.com/watch?v=VZ4pd8huTzk)  
+公式サイト：https://www.ffviifs.com/ja/  
+（C）1997, 2021 SQUARE ENIX CO., LTD. All Rights Reserved.
+
 ## SCARLET NEXUS
 [![](https://img.youtube.com/vi/xWC2d0ZrOk4/0.jpg)](https://www.youtube.com/watch?v=xWC2d0ZrOk4)  
 公式サイト：https://snx.bn-ent.net/  
