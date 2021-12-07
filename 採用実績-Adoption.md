@@ -1,3 +1,8 @@
+## 真・女神転生V
+[![](https://img.youtube.com/vi/bhOp46wNy-Q/0.jpg)](https://www.youtube.com/watch?v=bhOp46wNy-Q)  
+公式サイト：https://megaten5.jp/  
+（C）ATLUS（C）SEGA All rights reserved.
+
 ## FINAL FANTASY VII THE FIRST SOLDIER
 [![](https://img.youtube.com/vi/VZ4pd8huTzk/0.jpg)](https://www.youtube.com/watch?v=VZ4pd8huTzk)  
 公式サイト：https://www.ffviifs.com/ja/  
