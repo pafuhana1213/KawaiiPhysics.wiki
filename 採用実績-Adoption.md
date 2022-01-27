@@ -1,3 +1,8 @@
+## ブレイブリーデフォルト ブリリアントライツ  
+[![](https://img.youtube.com/vi/GkyP4aWGEfk/0.jpg)](https://www.youtube.com/watch?v=GkyP4aWGEfk)  
+公式サイト：https://www.jp.square-enix.com/bdbl_SP/  
+（C）2022 SQUARE ENIX CO., LTD. All Rights Reserved.  
+  
 ## 真・女神転生V
 [![](https://img.youtube.com/vi/bhOp46wNy-Q/0.jpg)](https://www.youtube.com/watch?v=bhOp46wNy-Q)  
 公式サイト：https://megaten5.jp/  
