@@ -1,3 +1,9 @@
+## ディオフィールドクロニクル  
+[![](https://img.youtube.com/vi/MnAkc29rL0U/0.jpg)](https://www.youtube.com/watch?v=MnAkc29rL0U)  
+公式サイト：https://www.jp.square-enix.com/diofieldchronicle/  
+© 2022 SQUARE ENIX CO., LTD. All Rights Reserved.  
+© Silvertone, Inc.  
+
 ## ブレイブリーデフォルト ブリリアントライツ  
 [![](https://img.youtube.com/vi/GkyP4aWGEfk/0.jpg)](https://www.youtube.com/watch?v=GkyP4aWGEfk)  
 公式サイト：https://www.jp.square-enix.com/bdbl_SP/  
@@ -12,6 +18,11 @@
 [![](https://img.youtube.com/vi/VZ4pd8huTzk/0.jpg)](https://www.youtube.com/watch?v=VZ4pd8huTzk)  
 公式サイト：https://www.ffviifs.com/ja/  
 （C）1997, 2021 SQUARE ENIX CO., LTD. All Rights Reserved.
+
+## No More Heroes III
+[![](https://img.youtube.com/vi/aTWgYghqaF8/0.jpg)](https://www.youtube.com/watch?v=aTWgYghqaF8)  
+公式サイト：https://nmh.marv.jp/nmh3/  
+©Marvelous Inc. Developed by Grasshopper Manufacture Inc.  
 
 ## SCARLET NEXUS
 [![](https://img.youtube.com/vi/xWC2d0ZrOk4/0.jpg)](https://www.youtube.com/watch?v=xWC2d0ZrOk4)  
