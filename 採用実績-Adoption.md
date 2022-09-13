@@ -1,3 +1,8 @@
+## HARVESTELLA
+[![](https://img.youtube.com/vi/jGrBvKF8xGw/0.jpg)](https://www.youtube.com/watch?v=jGrBvKF8xGw)  
+公式サイト：https://www.jp.square-enix.com/harvestella/  
+© 2022 SQUARE ENIX CO., LTD. All Rights Reserved.  
+
 ## ディオフィールドクロニクル  
 [![](https://img.youtube.com/vi/MnAkc29rL0U/0.jpg)](https://www.youtube.com/watch?v=MnAkc29rL0U)  
 公式サイト：https://www.jp.square-enix.com/diofieldchronicle/  
