@@ -1,3 +1,8 @@
+## THE KING OF FIGHTERS XV
+[![](https://img.youtube.com/vi/VVrjFY7bfn0/0.jpg)](https://www.youtube.com/watch?v=VVrjFY7bfn0)  
+公式サイト：https://www.snk-corp.co.jp/official/kof-xv/index.html  
+©SNK CORPORATION ALL RIGHTS RESERVED.
+
 ## HARVESTELLA
 [![](https://img.youtube.com/vi/jGrBvKF8xGw/0.jpg)](https://www.youtube.com/watch?v=jGrBvKF8xGw)  
 公式サイト：https://www.jp.square-enix.com/harvestella/  
