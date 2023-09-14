@@ -20,7 +20,7 @@
 © Silvertone, Inc.  
 
 ## ブレイブリーデフォルト ブリリアントライツ  
-[![](https://img.youtube.com/vi/GkyP4aWGEfk/0.jpg)](https://www.youtube.com/watch?v=GkyP4aWGEfk)  
+[![](https://img.youtube.com/vi/pyXh2WjCkJA/0.jpg)](https://www.youtube.com/watch?v=pyXh2WjCkJA)  
 公式サイト：https://www.jp.square-enix.com/bdbl_SP/  
 （C）2022 SQUARE ENIX CO., LTD. All Rights Reserved.  
   
