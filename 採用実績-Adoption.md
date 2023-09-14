@@ -1,3 +1,8 @@
+## FREDERICA
+[![](https://img.youtube.com/vi/alvGKkvz-a8/0.jpg)](https://www.youtube.com/watch?v=alvGKkvz-a8)  
+公式サイト：https://www.marv.jp/special/game/frederica/  
+©2023 Marvelous Inc.
+
 ## THE KING OF FIGHTERS XV
 [![](https://img.youtube.com/vi/VVrjFY7bfn0/0.jpg)](https://www.youtube.com/watch?v=VVrjFY7bfn0)  
 公式サイト：https://www.snk-corp.co.jp/official/kof-xv/index.html  
