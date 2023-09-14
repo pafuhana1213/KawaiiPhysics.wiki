@@ -3,6 +3,11 @@
 公式サイト：https://www.marv.jp/special/game/frederica/  
 ©2023 Marvelous Inc.
 
+## NANASHI Sing up vol.1-Sparkle-
+[![](https://img.youtube.com/vi/jHP8bx_IXPQ/0.jpg)](https://www.youtube.com/watch?v=jHP8bx_IXPQ)  
+公式サイト：https://www.774.ai/  
+©774inc.
+
 ## THE KING OF FIGHTERS XV
 [![](https://img.youtube.com/vi/VVrjFY7bfn0/0.jpg)](https://www.youtube.com/watch?v=VVrjFY7bfn0)  
 公式サイト：https://www.snk-corp.co.jp/official/kof-xv/index.html  
