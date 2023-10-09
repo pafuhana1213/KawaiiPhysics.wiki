@@ -1,3 +1,6 @@
+## X (Twitter)
+[#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics&src=typed_query&f=live)
+
 ## 超探偵事件簿 レインコード
 [![](https://img.youtube.com/vi/RGI05R8P_0Y/0.jpg)](https://www.youtube.com/watch?v=RGI05R8P_0Y)  
 公式サイト：https://www.spike-chunsoft.co.jp/raincode/  
