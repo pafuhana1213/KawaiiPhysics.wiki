@@ -13,6 +13,11 @@
 公式サイト：https://www.marv.jp/special/game/frederica/  
 ©2023 Marvelous Inc.
 
+## Tower of Fantasy（幻塔）
+[![](https://img.youtube.com/vi/hMkJWe4nlIQ/0.jpg)](https://www.youtube.com/watch?v=hMkJWe4nlIQ)  
+公式サイト：https://www.toweroffantasy-global.com/home.html?lang=ja  
+©2023 Proxima Beta Pte. Ltd. All rights reserved.  ©Hotta Studio. All Rights Reserved.
+
 ## NANASHI Sing up vol.1-Sparkle-
 [![](https://img.youtube.com/vi/jHP8bx_IXPQ/0.jpg)](https://www.youtube.com/watch?v=jHP8bx_IXPQ)  
 公式サイト：https://www.774.ai/  
