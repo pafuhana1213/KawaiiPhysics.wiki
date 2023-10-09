@@ -1,3 +1,13 @@
+## 超探偵事件簿 レインコード
+[![](https://img.youtube.com/vi/RGI05R8P_0Y/0.jpg)](https://www.youtube.com/watch?v=RGI05R8P_0Y)  
+公式サイト：https://www.spike-chunsoft.co.jp/raincode/  
+©Spike Chunsoft Co., Ltd. All Rights Reserved.
+
+## なつもん！ 20世紀の夏休み
+[![](https://img.youtube.com/vi/3Ofz97sZ6ZI/0.jpg)](https://www.youtube.com/watch?v=3Ofz97sZ6ZI)  
+公式サイト：https://www.spike-chunsoft.co.jp/natsumon/  
+©2023 TOYBOX Inc./Millennium Kitchen Co., Ltd
+
 ## FREDERICA
 [![](https://img.youtube.com/vi/alvGKkvz-a8/0.jpg)](https://www.youtube.com/watch?v=alvGKkvz-a8)  
 公式サイト：https://www.marv.jp/special/game/frederica/  
@@ -49,7 +59,7 @@
 公式サイト：https://snx.bn-ent.net/  
 SCARLET NEXUS &（C）BANDAI NAMCO Entertainment Inc.
 
-## BLUE PROTOCOL クローズドβ テスト
+## BLUE PROTOCOL
 [![](https://img.youtube.com/vi/xtzsuQgSPsU/0.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)  
 公式サイト：https://blue-protocol.com/  
 （C）BANDAI NAMCO Online Inc. （C）BANDAI NAMCO Studios Inc.
