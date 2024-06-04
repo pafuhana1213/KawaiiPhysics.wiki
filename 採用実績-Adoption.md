@@ -1,6 +1,10 @@
 ## X (Twitter)
 [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics&src=typed_query&f=live)
 
+## プリンセスピーチ Showtime!
+[![](https://img.youtube.com/vi/ZPVuFRzHsFU/0.jpg)](https://www.youtube.com/watch?v=ZPVuFRzHsFU)  
+公式サイト：https://www.nintendo.com/jp/switch/amjja/index.html  
+
 ## 超探偵事件簿 レインコード
 [![](https://img.youtube.com/vi/RGI05R8P_0Y/0.jpg)](https://www.youtube.com/watch?v=RGI05R8P_0Y)  
 公式サイト：https://www.spike-chunsoft.co.jp/raincode/  
