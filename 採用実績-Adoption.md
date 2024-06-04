@@ -71,6 +71,11 @@
 [![](https://img.youtube.com/vi/pyXh2WjCkJA/0.jpg)](https://www.youtube.com/watch?v=pyXh2WjCkJA)  
 公式サイト：https://www.jp.square-enix.com/bdbl_SP/  
 （C）2022 SQUARE ENIX CO., LTD. All Rights Reserved.  
+
+## BRAVELY DEFAULT II
+[![](https://img.youtube.com/vi/MX1-vxefI6I/0.jpg)](https://www.youtube.com/watch?v=MX1-vxefI6I)  
+公式サイト：https://www.jp.square-enix.com/bd2/  
+© SQUARE ENIX
   
 ## 真・女神転生V
 [![](https://img.youtube.com/vi/bhOp46wNy-Q/0.jpg)](https://www.youtube.com/watch?v=bhOp46wNy-Q)  
