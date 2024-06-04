@@ -1,6 +1,11 @@
 ## X (Twitter)
 [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics&src=typed_query&f=live)
 
+## Stellar Blade
+[![](https://img.youtube.com/vi/SdfD9pDXvow/0.jpg)](https://www.youtube.com/watch?v=SdfD9pDXvow)   
+公式サイト：https://www.playstation.com/ja-jp/games/stellar-blade/  
+©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
+
 ## プリンセスピーチ Showtime!
 [![](https://img.youtube.com/vi/ZPVuFRzHsFU/0.jpg)](https://www.youtube.com/watch?v=ZPVuFRzHsFU)  
 公式サイト：https://www.nintendo.com/jp/switch/amjja/index.html  
