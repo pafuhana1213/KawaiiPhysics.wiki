@@ -6,6 +6,11 @@
 公式サイト：https://www.playstation.com/ja-jp/games/stellar-blade/  
 ©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
 
+## SAND LAND
+[![](https://img.youtube.com/vi/mOkfVX-eHIQ/0.jpg)](https://www.youtube.com/watch?v=mOkfVX-eHIQ)  
+公式サイト：https://sandland-g.bn-ent.net/  
+©バード・スタジオ／集英社 ©Bandai Namco Entertainment Inc.
+
 ## プリンセスピーチ Showtime!
 [![](https://img.youtube.com/vi/ZPVuFRzHsFU/0.jpg)](https://www.youtube.com/watch?v=ZPVuFRzHsFU)  
 公式サイト：https://www.nintendo.com/jp/switch/amjja/index.html  
