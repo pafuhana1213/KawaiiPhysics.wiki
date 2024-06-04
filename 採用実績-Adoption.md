@@ -6,6 +6,11 @@
 公式サイト：https://www.nintendo.com/jp/switch/amjja/index.html  
 ©Nintendo
 
+## ペルソナ3 リロード
+[![](https://img.youtube.com/vi/yQBy6JXQ78U/0.jpg)](https://www.youtube.com/watch?v=yQBy6JXQ78U)  
+公式サイト：https://p3re.jp/  
+©ATLUS ©SEGA All rights reserved.
+
 ## グランブルーファンタジーヴァーサス -ライジング-
 [![](https://img.youtube.com/vi/pKKFK-luWOw/0.jpg)](https://www.youtube.com/watch?v=pKKFK-luWOw)  
 公式サイト：https://rising.granbluefantasy.jp/  
