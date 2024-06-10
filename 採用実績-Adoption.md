@@ -21,6 +21,11 @@
 公式サイト：https://p3re.jp/  
 ©ATLUS ©SEGA All rights reserved.
 
+## 呪術廻戦 戦華双乱
+[![](https://img.youtube.com/vi/C06OoAdE7-w/0.jpg)](https://www.youtube.com/watch?v=C06OoAdE7-w)  
+公式サイト：https://jj-senkasouran.bn-ent.net/  
+©芥見下々／集英社・呪術廻戦製作委員会 ©2021「劇場版 呪術廻戦 0」製作委員会 ©芥見下々／集英社 ©Bandai Namco Entertainment Inc.
+
 ## グランブルーファンタジーヴァーサス -ライジング-
 [![](https://img.youtube.com/vi/pKKFK-luWOw/0.jpg)](https://www.youtube.com/watch?v=pKKFK-luWOw)  
 公式サイト：https://rising.granbluefantasy.jp/  
