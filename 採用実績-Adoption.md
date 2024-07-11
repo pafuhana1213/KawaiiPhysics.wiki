@@ -1,6 +1,11 @@
 ## X (Twitter)
 [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics&src=typed_query&f=live)
 
+## 鳴潮 (Wuthering Waves)
+[![](https://img.youtube.com/vi/jeIouRAxR1E/0.jpg)](https://www.youtube.com/watch?v=jeIouRAxR1E)  
+公式サイト：https://wutheringwaves.kurogames.com/jp/  
+©KURO GAMES. ALL RIGHTS RESERVED.
+
 ## Stellar Blade
 [![](https://img.youtube.com/vi/SdfD9pDXvow/0.jpg)](https://www.youtube.com/watch?v=SdfD9pDXvow)   
 公式サイト：https://www.playstation.com/ja-jp/games/stellar-blade/  
