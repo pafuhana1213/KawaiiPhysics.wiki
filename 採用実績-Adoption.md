@@ -36,6 +36,11 @@
 公式サイト：https://rising.granbluefantasy.jp/  
 ©Cygames, Inc. Developed by ARC SYSTEM WORKS
 
+## Lies of P
+[![](https://img.youtube.com/vi/kXZoKdr-xeo/0.jpg)](https://www.youtube.com/watch?v=kXZoKdr-xeo)  
+公式サイト：https://www.liesofp.com/ja-jp/  
+© NEOWIZ. All Rights Reserved.
+
 ## 超探偵事件簿 レインコード
 [![](https://img.youtube.com/vi/RGI05R8P_0Y/0.jpg)](https://www.youtube.com/watch?v=RGI05R8P_0Y)  
 公式サイト：https://www.spike-chunsoft.co.jp/raincode/  
