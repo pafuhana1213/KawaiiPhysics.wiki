@@ -202,4 +202,56 @@
 
 ***
 
-  
+# Kawaii Physics External Force
+## common
+### ApplyBoneFilter
+- 外力を適応するボーンを指定（＝指定しなかったボーンには適応しない）  
+  `Specify the bones to which the external force will be applied (= the force will not be applied to bones that are not specified)`
+
+### IgnoreBoneFilter
+- 外力を適応しないボーンを指定  
+  `Specify the bones to which the external force will be NOT applied`
+
+### ExternalForceSpace
+- 外力の空間を指定  
+  `Specify the space in which the external force will be applied`
+
+### RandomForceScale
+- ランダムな外力スケールの範囲を指定  
+  `Specify the range of random force scale`
+
+## Basic
+### ForceDir  
+-  `Direction of the external force`
+### ForceRateByBoneLengthRate
+-  各ボーンに適用するForce Rateを補正  
+  `Corrects the Force Rate applied to each bone`
+### Interval
+-  `Interval for applying force`
+
+## Gravity
+### ForceRateByBoneLengthRate
+-  各ボーンに適用するForce Rateを補正  
+  `Corrects the Force Rate applied to each bone`
+### bUseCharacterGravityDirection
+-  Character側で設定されたCustomGravityDirectionを使用するフラグ  
+  `Flag to use CustomGravityDirection set on the Character side`
+### bUseCharacterGravityScale
+-  Character側で設定されたGravityScaleを使用するフラグ  
+  `Flag to use GravityScale set on the Character side`
+
+## Curve
+### ForceCurve
+-  時間に応じて変化する外力をカーブで設定  
+  `Set the external force that changes over time using a curve`
+### CurveEvaluateType  
+-  カーブの評価方式  
+  `Curve evaluation method`
+### SubstepCount
+-  経過時間の分割数  
+  `Number of divisions of elapsed time`
+### TimeScale
+-  `Scale of the time`
+### ForceRateByBoneLengthRate
+- 各ボーンに適用するForce Rateを補正  
+  `Corrects the Force Rate applied to each bone`
