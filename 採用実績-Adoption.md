@@ -1,6 +1,11 @@
 ## X (Twitter)
 [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics&src=typed_query&f=live)
 
+## 聖剣伝説 VISIONS of MANA
+[![](https://img.youtube.com/vi/k7MGvDzHJ00/0.jpg)](https://www.youtube.com/watch?v=k7MGvDzHJ00)  
+公式サイト：https://www.jp.square-enix.com/seiken_vom/index.html  
+© SQUARE ENIX
+
 ## 鳴潮 (Wuthering Waves)
 [![](https://img.youtube.com/vi/jeIouRAxR1E/0.jpg)](https://www.youtube.com/watch?v=jeIouRAxR1E)  
 公式サイト：https://wutheringwaves.kurogames.com/jp/  
