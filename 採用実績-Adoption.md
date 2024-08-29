@@ -117,6 +117,11 @@ TEKKEN(TM)8 & (C)Bandai Namco Entertainment Inc.
 公式サイト：https://nmh.marv.jp/nmh3/  
 ©Marvelous Inc. Developed by Grasshopper Manufacture Inc.  
 
+## Caligula2
+[![](https://img.youtube.com/vi/fngwHf3aIGg/0.jpg)](https://www.youtube.com/watch?v=fngwHf3aIGg)  
+公式サイト：https://www.cs.furyu.jp/caligula2/  
+© FURYU Corporation.
+
 ## SCARLET NEXUS
 [![](https://img.youtube.com/vi/xWC2d0ZrOk4/0.jpg)](https://www.youtube.com/watch?v=xWC2d0ZrOk4)  
 公式サイト：https://snx.bn-ent.net/  
