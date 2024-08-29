@@ -41,6 +41,11 @@
 公式サイト：https://rising.granbluefantasy.jp/  
 ©Cygames, Inc. Developed by ARC SYSTEM WORKS
 
+## TEKKEN 8
+[![](https://img.youtube.com/vi/uspZCOUWfRY/0.jpg)](https://www.youtube.com/watch?v=uspZCOUWfRY)  
+公式サイト：https://tk8.tekken-official.jp/  
+TEKKEN(TM)8 & (C)Bandai Namco Entertainment Inc.
+
 ## Lies of P
 [![](https://img.youtube.com/vi/kXZoKdr-xeo/0.jpg)](https://www.youtube.com/watch?v=kXZoKdr-xeo)  
 公式サイト：https://www.liesofp.com/ja-jp/  
