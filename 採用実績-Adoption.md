@@ -1,6 +1,11 @@
 ## X (Twitter)
 [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics&src=typed_query&f=live)
 
+## 餓狼伝説 City of the Wolves
+[![](https://img.youtube.com/vi/uBBsQiifm5w/0.jpg)](https://www.youtube.com/watch?v=uBBsQiifm5w)　　   
+公式サイト：https://www.snk-corp.co.jp/official/fatalfury-cotw/  
+© SNK CORPORATION ALL RIGHTS RESERVED.  
+
 ## ロマンシング サガ2 リベンジオブザセブン
 [![](https://img.youtube.com/vi/O56vQEZ_j8w/0.jpg)](https://www.youtube.com/watch?v=O56vQEZ_j8w)   
 公式サイト：https://www.jp.square-enix.com/rs2r/  
