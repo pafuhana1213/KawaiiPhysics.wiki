@@ -12,6 +12,7 @@
 
 ### Tutorials / チュートリアル
 - [Index / 目次](Tutorials)
+- [Tips / オススメ機能](Tips)
 - [Hair / 髪](Tutorial-Hair)
 - [Skirt / スカート](Tutorial-Skirt)
 - [Accessories / アクセサリー](Tutorial-Accessories)
@@ -26,5 +27,5 @@
 
 ### External Links / 外部リンク
 - [GitHub](https://github.com/pafuhana1213/KawaiiPhysics)
-- [Unreal Marketplace](https://www.unrealengine.com/marketplace/ja/product/kawaii-physics)
+- [Fab](https://www.fab.com/ja/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)
 - [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics)
