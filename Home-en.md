@@ -62,7 +62,7 @@ Used in **30+ commercial titles**!
 
 ## Installation
 
-### Fab (Paid, with Priority Support)
+### Fab (Paid, Priority Support)
 1. Purchase from [Fab](https://www.fab.com/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)
 2. Install via Epic Games Launcher
 3. Enable in Project Plugins
