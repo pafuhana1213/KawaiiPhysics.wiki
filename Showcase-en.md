@@ -10,7 +10,7 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 ## 2026
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
@@ -123,15 +123,13 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <sub>Bandai Namco Entertainment</sub>
 </td>
 <td align="center">
-</td>
-</tr>
-<tr>
-<td align="center">
 <a href="https://www.youtube.com/watch?v=ZPVuFRzHsFU">
 <img src="https://img.youtube.com/vi/ZPVuFRzHsFU/mqdefault.jpg" width="280"><br>
 <b>Princess Peach: Showtime!</b></a><br>
 <sub>Nintendo</sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=yQBy6JXQ78U">
 <img src="https://img.youtube.com/vi/yQBy6JXQ78U/mqdefault.jpg" width="280"><br>
@@ -143,6 +141,8 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <img src="https://img.youtube.com/vi/C06OoAdE7-w/mqdefault.jpg" width="280"><br>
 <b>Jujutsu Kaisen: Cursed Clash</b></a><br>
 <sub>Bandai Namco Entertainment</sub>
+</td>
+<td align="center">
 </td>
 </tr>
 </table>
@@ -300,7 +300,7 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 ## 2020
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=xtzsuQgSPsU">
