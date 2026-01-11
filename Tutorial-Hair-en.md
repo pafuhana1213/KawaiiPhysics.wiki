@@ -19,9 +19,9 @@ This tutorial explains how to set up hair physics.
 
 Basic setup for long hair.
 
-#### Recommended Parameters
+#### Reference Parameters
 
-| Parameter | Recommended | Description |
+| Parameter | Reference | Description |
 |-----------|-------------|-------------|
 | Damping | 0.1-0.2 | Light sway |
 | Stiffness | 0.05-0.1 | Soft movement |
@@ -42,9 +42,9 @@ Basic setup for long hair.
 
 Setup for bundled hair.
 
-#### Recommended Parameters
+#### Reference Parameters
 
-| Parameter | Recommended | Description |
+| Parameter | Reference | Description |
 |-----------|-------------|-------------|
 | Damping | 0.15-0.25 | Slightly stiffer sway |
 | Stiffness | 0.1-0.2 | Maintain shape |
@@ -81,9 +81,9 @@ Setup for two bundles on each side.
 
 Setup for short hair.
 
-#### Recommended Parameters
+#### Reference Parameters
 
-| Parameter | Recommended | Description |
+| Parameter | Reference | Description |
 |-----------|-------------|-------------|
 | Damping | 0.2-0.3 | Quick settling |
 | Stiffness | 0.15-0.25 | Strong shape retention |

@@ -17,9 +17,9 @@ This tutorial explains how to set up physics for objects other than hair and ski
 
 Setup for small accessories.
 
-### Recommended Parameters
+### Reference Parameters
 
-| Parameter | Recommended | Description |
+| Parameter | Reference | Description |
 |-----------|-------------|-------------|
 | Damping | 0.1-0.2 | Light sway |
 | Stiffness | 0.05-0.1 | Soft movement |
@@ -39,9 +39,9 @@ Setup for small accessories.
 
 Setup for cloth-like accessories.
 
-### Recommended Parameters
+### Reference Parameters
 
-| Parameter | Recommended | Description |
+| Parameter | Reference | Description |
 |-----------|-------------|-------------|
 | Damping | 0.15-0.25 | Moderate damping |
 | Stiffness | 0.1-0.15 | Shape retention |
@@ -63,9 +63,9 @@ Long capes need attention to:
 
 Setup for animal character tails.
 
-### Recommended Parameters
+### Reference Parameters
 
-| Parameter | Recommended | Description |
+| Parameter | Reference | Description |
 |-----------|-------------|-------------|
 | Damping | 0.2-0.3 | Moderate settling |
 | Stiffness | 0.15-0.25 | Shape retention |
@@ -85,9 +85,9 @@ Setup for animal character tails.
 
 Setup for near-rigid items.
 
-### Recommended Parameters
+### Reference Parameters
 
-| Parameter | Recommended | Description |
+| Parameter | Reference | Description |
 |-----------|-------------|-------------|
 | Damping | 0.3-0.5 | Quick settling |
 | Stiffness | 0.3-0.5 | Strong shape retention |

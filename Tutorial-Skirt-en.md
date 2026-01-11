@@ -29,9 +29,9 @@ Compared to hair, skirts have these challenges:
 
 First, set up one bone chain.
 
-#### Recommended Parameters
+#### Reference Parameters
 
-| Parameter | Recommended | Description |
+| Parameter | Reference | Description |
 |-----------|-------------|-------------|
 | Damping | 0.2-0.3 | Moderate damping |
 | Stiffness | 0.1-0.2 | Shape retention |
@@ -68,9 +68,9 @@ To prevent adjacent bone chains from separating too much, use **Bone Constraint*
    - **Bone2:** Right side bone (e.g., `skirt_R_01`)
 3. Similarly, add adjacent bone pairs
 
-### Recommended Settings
+### Reference Settings
 
-| Parameter | Recommended |
+| Parameter | Reference |
 |-----------|-------------|
 | Global Compliance Type | Soft |
 | Constraint Iteration Count (Before) | 1-2 |

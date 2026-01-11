@@ -50,19 +50,19 @@ KawaiiPhysicsの全パラメータについて解説します。
 
 ### Damping
 減衰度。揺れの強さを制御します。値が小さいほど、加速度を物理挙動に反映します。
-- **推奨値:** 0.1〜0.3
+- **参考値:** 0.1〜0.3
 
 ### Stiffness
 剛性度。値が大きいほど、元の形状を維持します。
-- **推奨値:** 0.05〜0.2
+- **参考値:** 0.05〜0.2
 
 ### World Damping Location
 ワールド座標系におけるSkeletalMeshComponentの移動量の反映度。
-- **推奨値:** 0.5〜0.8
+- **参考値:** 0.5〜0.8
 
 ### World Damping Rotation
 ワールド座標系におけるSkeletalMeshComponentの回転量の反映度。
-- **推奨値:** 0.5〜0.8
+- **参考値:** 0.5〜0.8
 
 ### Skeletal Component Movement Scale
 *v1.19で追加*
@@ -94,7 +94,7 @@ SkeletalMeshComponentの移動が物理シミュレーションに与える影�
 各ボーンの物理パラメータを毎フレーム更新するフラグ。無効にするとパフォーマンスが僅かに改善しますが、実行中に物理パラメータを変更できなくなります。
 
 ### Reset Bone Transform When Bone Not Found
-制御対象のボーンが見つからない場合にTransformをリセットするフラグ。基本的には無効を推奨します。
+制御対象のボーンが見つからない場合にTransformをリセットするフラグ。基本的には無効にしてください。
 
 ---
 
@@ -200,7 +200,7 @@ Bone Constraintで用いる剛性タイプ。
 BoneConstraint処理の対象となるボーンのペアを設定します。スカートのように、ボーン間の距離を維持したい場合に使用します。
 
 ### Bone Constraints Data Asset
-BoneConstraint設定（DataAsset版）。別AnimNode・ABPで設定を流用したい場合に推奨します。正規表現ベースのボーン設定にも対応しています。
+BoneConstraint設定（DataAsset版）。別AnimNode・ABPで設定を流用したい場合に使用します。正規表現ベースのボーン設定にも対応しています。
 
 ---
 

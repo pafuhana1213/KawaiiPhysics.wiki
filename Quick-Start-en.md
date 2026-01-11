@@ -59,7 +59,7 @@ Open the Animation Blueprint for the SkeletalMesh you want to add physics to.
 
 ### First Parameters to Adjust
 
-| Parameter | Description | Recommended Initial Value |
+| Parameter | Description | Reference Value |
 |-----------|-------------|---------------------------|
 | **Damping** | Motion decay speed | 0.1-0.3 |
 | **Stiffness** | Force to return to original shape | 0.05-0.2 |

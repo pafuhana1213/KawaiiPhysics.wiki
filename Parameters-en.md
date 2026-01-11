@@ -50,19 +50,19 @@ Basic parameters for physics simulation.
 
 ### Damping
 Damping of physical behavior. As the value is smaller, acceleration is more reflected in the physical behavior.
-- **Recommended:** 0.1-0.3
+- **Reference:** 0.1-0.3
 
 ### Stiffness
 Stiffness of physical behavior. As the value is larger, pre-physics shape is more respected.
-- **Recommended:** 0.05-0.2
+- **Reference:** 0.05-0.2
 
 ### World Damping Location
 Influence from movement in world coordinate system of Skeletal Mesh Component.
-- **Recommended:** 0.5-0.8
+- **Reference:** 0.5-0.8
 
 ### World Damping Rotation
 Influence from rotation in world coordinate system of Skeletal Mesh Component.
-- **Recommended:** 0.5-0.8
+- **Reference:** 0.5-0.8
 
 ### Collision Radius
 Radius of each bone's collision.
@@ -89,7 +89,7 @@ Fix bones on the specified plane axis.
 Flag to update physics parameters of each bone every frame. Disabling this will slightly improve performance, but physics parameters cannot be changed during execution.
 
 ### Reset Bone Transform When Bone Not Found
-Flag to reset Transform when the controlled bone is not found. Generally recommended to disable.
+Flag to reset Transform when the controlled bone is not found. Generally should be disabled.
 
 ### Skeletal Component Movement Scale
 *Added in v1.19*
