@@ -74,8 +74,6 @@ KawaiiPhysicsは、髪、スカート、胸など、様々な部位の揺れ物�
 ## リンク
 
 - [GitHub Repository](https://github.com/pafuhana1213/KawaiiPhysics)
-- [Fab](https://www.fab.com/ja/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)
-- [Booth](https://pafuhana1213.booth.pm/items/6275096)
 - [#KawaiiPhysics (Twitter/X)](https://twitter.com/search?q=%23kawaiiphysics)
 
 ---
