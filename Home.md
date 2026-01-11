@@ -62,14 +62,14 @@ KawaiiPhysicsは、髪、スカート、胸など、様々な部位の揺れ物�
 
 ## インストール
 
-### Fab（有料・サポート付き）
+### Fab（有料・優先サポート付き）
 1. [Fab](https://www.fab.com/ja/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)から購入
 2. Epic Games Launcherでインストール
 3. プロジェクトのPluginsで有効化
 
-### Booth（有料・サポート付き）
-1. [Booth](https://pafuhana1213.booth.pm/items/6275096)から購入
-2. ダウンロードしたファイルをPluginsフォルダに配置
+### Booth（無料）
+1. [Booth](https://pafuhana1213.booth.pm/items/6275096)からダウンロード
+2. Pluginsフォルダに配置
 
 ### GitHub Releases（無料）
 1. [Releases](https://github.com/pafuhana1213/KawaiiPhysics/releases)から対応UEバージョンのzipをダウンロード
