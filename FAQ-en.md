@@ -23,7 +23,9 @@
 
 ### Q: What Unreal Engine versions are supported?
 
-**A:** UE 4.27 and later. UE5 is fully supported.
+**A:**
+- **UE 5.3-5.7:** Full Support (v1.20.0)
+- **UE 4.27:** Legacy Support (v1.11.1)
 
 ---
 
@@ -147,8 +149,18 @@
 
 **A:** Options include:
 
-1. Use **Bone Constraint** (experimental feature)
+1. Use **Bone Constraint** (promoted to Production Ready in v1.19)
 2. Chain multiple KawaiiPhysics nodes in series
+
+### Q: Skirt penetrates legs
+
+**A:** Use the **Sync Bone** feature added in v1.20. By synchronizing skirt bones with the movement of reference bones (legs), you can reduce penetration issues. No need for separate ControlRig or PoseDriver implementation.
+
+Combining with collision (Capsule Limits) is more effective.
+
+### Q: How to disable physics only during specific animations?
+
+**A:** Use **AnimNotifyState: Set Alpha** added in v1.20. You can override the Alpha value of KawaiiPhysics during specific animation segments.
 
 ### Q: How do I use Curve data?
 
@@ -159,9 +171,21 @@
 
 Example: To reduce damping at the tip with Damping Curve, set Y=1 at X=0, Y=0.5 at X=1.
 
+### Q: Physics becomes erratic on elevators or moving platforms
+
+**A:** Use the following features added in v1.19:
+
+1. Change **Simulation Space** to World Space or Base Bone Space
+2. Adjust movement influence with **Skeletal Component Movement Scale**
+
+### Q: Physics goes crazy when character rotates 180 degrees suddenly
+
+**A:** Change **Simulation Space** to World Space or Base Bone Space. The traditional Component Space couldn't handle large rotations within a single frame.
+
 ---
 
 ## Still Having Issues?
 
-- Ask on [GitHub Issues](https://github.com/pafuhana1213/KawaiiPhysics/issues)
+- Ask questions on [GitHub Discussions](https://github.com/pafuhana1213/KawaiiPhysics/discussions)
+- Report bugs on [GitHub Issues](https://github.com/pafuhana1213/KawaiiPhysics/issues)
 - Share on [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics)

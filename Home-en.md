@@ -52,9 +52,11 @@ Used in **30+ commercial titles**!
 
 | UE Version | Status |
 |------------|--------|
-| UE 5.4+ | Full Support |
-| UE 5.0-5.3 | Supported |
-| UE 4.27 | Legacy Support |
+| UE 5.5-5.7 | Full Support |
+| UE 5.3-5.4 | Supported |
+| UE 4.27 | Legacy Support (v1.11.1) |
+
+**Latest Version:** v1.20.0 (January 2026)
 
 ---
 

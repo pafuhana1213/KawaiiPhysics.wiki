@@ -10,12 +10,17 @@ KawaiiPhysicsの全パラメータについて解説します。
 
 - [Modify Target](#modify-target)
 - [Physics Settings](#physics-settings)
+- [Simulation Space](#simulation-space)
 - [Curve Data](#curve-data)
 - [Limits (コリジョン)](#limits)
-- [Bone Constraint (実験的)](#bone-constraint-experimental)
+- [Bone Constraint](#bone-constraint)
+- [Sync Bone](#sync-bone)
 - [External Force](#external-force)
 - [World Collision](#world-collision)
 - [External Force Presets](#external-force-presets)
+- [AnimNotify](#animnotify)
+- [Gameplay Tag](#gameplay-tag)
+- [デバッグ・コンソール変数](#デバッグコンソール変数)
 
 ---
 
@@ -25,6 +30,8 @@ KawaiiPhysicsの全パラメータについて解説します。
 
 ### Root Bone
 指定ボーンとそれ以下のボーンを制御対象にします。
+
+**v1.17以降:** 複数のRoot Boneを設定可能になりました。
 
 ### Exclude Bones
 指定したボーンとそれ以下のボーンを制御対象から除外します。
@@ -57,6 +64,11 @@ KawaiiPhysicsの全パラメータについて解説します。
 ワールド座標系におけるSkeletalMeshComponentの回転量の反映度。
 - **推奨値:** 0.5〜0.8
 
+### Skeletal Component Movement Scale
+*v1.19で追加*
+
+SkeletalMeshComponentの移動が物理シミュレーションに与える影響度を調整します。エレベーターや移動プラットフォーム上での動作調整に有用です。
+
 ### Collision Radius
 各ボーンのコリジョン半径。
 
@@ -83,6 +95,26 @@ KawaiiPhysicsの全パラメータについて解説します。
 
 ### Reset Bone Transform When Bone Not Found
 制御対象のボーンが見つからない場合にTransformをリセットするフラグ。基本的には無効を推奨します。
+
+---
+
+## Simulation Space
+
+*v1.19で追加*
+
+物理シミュレーションの座標系を設定します。
+
+### Simulation Space
+シミュレーションを行う座標系を選択します。
+
+| 値 | 説明 |
+|---|------|
+| Component Space | コンポーネント座標系（従来の動作） |
+| World Space | ワールド座標系 |
+| Base Bone Space | ベースボーン座標系 |
+
+**使用例:**
+- 1フレーム内でルートボーンが180度回転するような場合に、World SpaceやBase Bone Spaceを使用すると安定します。
 
 ---
 
@@ -129,14 +161,28 @@ Limit Angleパラメータを補正します。
 ### Planar Limits
 平面コリジョン。
 
+### Box Limits
+*v1.20で可視化対応*
+
+ボックスコリジョン。
+
 ### Limits Data Asset
 コリジョン設定（DataAsset版）。別AnimNode・ABPで設定を流用したい場合に使用します。
 
+**v1.16以降:** ボーン選択がテキスト入力から階層メニューに改善。Limitsをエクスポートするボタンが追加されました。
+
+### コリジョン自動生成
+*v1.17で追加*
+
+コリジョン形状を自動生成する機能が追加されました。
+
 ---
 
-## Bone Constraint (Experimental)
+## Bone Constraint
 
-ボーン間の距離を維持する実験的機能です。スカートなどに有効です。
+*v1.14で追加、v1.19でProduction Readyに昇格*
+
+XPBD（Extended Position-Based Dynamics）を使用して、ボーン間の距離を維持します。スカートなど、隣接するボーンチェーン同士が離れすぎるのを防ぐのに有効です。
 
 ### Global Compliance Type
 Bone Constraintで用いる剛性タイプ。
@@ -154,7 +200,22 @@ Bone Constraintで用いる剛性タイプ。
 BoneConstraint処理の対象となるボーンのペアを設定します。スカートのように、ボーン間の距離を維持したい場合に使用します。
 
 ### Bone Constraints Data Asset
-BoneConstraint設定（DataAsset版）。別AnimNode・ABPで設定を流用したい場合に推奨します。
+BoneConstraint設定（DataAsset版）。別AnimNode・ABPで設定を流用したい場合に推奨します。正規表現ベースのボーン設定にも対応しています。
+
+---
+
+## Sync Bone
+
+*v1.20で追加*
+
+参照ボーンの変位を対象ボーンに適用する機能です。スカート貫通などの問題を解決するのに役立ちます。
+
+### 概要
+Sync Boneは、指定した参照ボーン（例：足のボーン）の動きに応じて、対象ボーン（例：スカートのボーン）を同期させます。これにより、ControlRigやPoseDriverを別途設定することなく、貫通問題を軽減できます。
+
+### 使用例
+- スカートが足を貫通する問題の解決
+- マントが体を貫通する問題の解決
 
 ---
 
@@ -165,11 +226,37 @@ BoneConstraint設定（DataAsset版）。別AnimNode・ABPで設定を流用し�
 ### Gravity
 外力（重力など）。
 
+### Use Legacy Gravity
+*v1.20で追加*
+
+従来の重力処理を使用するフラグ。v1.20で重力処理が改善されましたが、過去の動作を維持したい場合に有効にします。
+
+### Use Gravity Direction in World Space
+*v1.20で追加*
+
+重力方向をワールド空間で使用するフラグ。
+
+### Use Default Gravity Z Project Setting
+*v1.20で追加*
+
+プロジェクト設定のDefaultGravityZ値を重力に乗算するフラグ。
+
+### Simple External Force
+単純な外力ベクトル。重力とは別に一定の外力を適用したい場合に使用します。
+
+### Use World Space Simple External Force
+Simple External Forceをワールド座標系で処理するフラグ。
+
 ### Enable Wind
 WindDirectionalSourceによる風の影響を有効にします。ClothやSpeedTreeとの併用を目的としています。
 
 ### Wind Scale
 WindDirectionalSourceによる風の影響度。
+
+### Wind Direction Noise
+*v1.19で追加*
+
+風向きにノイズを追加します。カメラの向きが風と一致する場合の不自然な表現を防止します。
 
 ### External Forces
 外力のプリセット。C++で独自のプリセットを追加可能です（Instanced Struct）。
@@ -219,7 +306,7 @@ WorldCollisionにて、指定したプレフィックスを持つボーンのコ
 外力を適用しないボーンを指定します。
 
 #### External Force Space
-外力の空間を指定します。
+外力の空間を指定します。ボーンのローカル座標系での力適用にも対応しています。
 
 #### Random Force Scale
 ランダムな外力スケールの範囲を指定します。
@@ -249,8 +336,51 @@ WorldCollisionにて、指定したプレフィックスを持つボーンのコ
 
 ---
 
+## AnimNotify
+
+アニメーションと連携するための機能です。
+
+### AnimNotifyState: Set Alpha
+*v1.20で追加*
+
+KawaiiPhysicsノードのAlpha値を、特定のアニメーションセグメント中にオーバーライドします。物理効果を一時的に無効化したい場合に使用します。
+
+**使用例:**
+- 特定のアニメーション中は物理を無効にしたい
+- カットシーン中は物理効果を弱めたい
+
+---
+
+## Gameplay Tag
+
+### KawaiiPhysics Tag
+AnimNotifyや外部システムからKawaiiPhysicsノードを識別・フィルタリングするためのタグ。複数のKawaiiPhysicsノードを使用する場合に、特定のノードのみを対象にした処理を行う際に有用です。
+
+---
+
+## デバッグ・コンソール変数
+
+*v1.16で追加*
+
+### コンソール変数
+
+| 変数 | 説明 |
+|------|------|
+| `a.AnimNode.KawaiiPhysics.Enable` | KawaiiPhysicsの有効/無効 |
+| `a.AnimNode.KawaiiPhysics.Debug` | デバッグ表示の有効/無効 |
+| `a.AnimNode.KawaiiPhysics.Debug.LengthRate` | 長さ比のデバッグ表示 |
+
+### デバッグ可視化
+*v1.20で拡張*
+
+- BoxおよびPlaneコリジョンの可視化に対応
+- コンソール変数で線の太さを調整可能
+
+---
+
 ## 関連リンク
 
 - [クイックスタート](Quick-Start) - 基本的なセットアップ
 - [FAQ](FAQ) - よくある質問
 - [チュートリアル](Tutorials) - 用途別の設定ガイド
+- [GitHub Discussions](https://github.com/pafuhana1213/KawaiiPhysics/discussions) - 質問・議論

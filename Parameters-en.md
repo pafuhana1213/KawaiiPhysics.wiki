@@ -10,12 +10,17 @@ Explanation of all KawaiiPhysics parameters.
 
 - [Modify Target](#modify-target)
 - [Physics Settings](#physics-settings)
+- [Simulation Space](#simulation-space)
 - [Curve Data](#curve-data)
 - [Limits (Collision)](#limits)
-- [Bone Constraint (Experimental)](#bone-constraint-experimental)
+- [Bone Constraint](#bone-constraint)
+- [Sync Bone](#sync-bone)
 - [External Force](#external-force)
 - [World Collision](#world-collision)
 - [External Force Presets](#external-force-presets)
+- [AnimNotify](#animnotify)
+- [Gameplay Tag](#gameplay-tag)
+- [Debug & Console Variables](#debug--console-variables)
 
 ---
 
@@ -25,6 +30,8 @@ Configure which bones to control.
 
 ### Root Bone
 Control the specified bone and all bones below it.
+
+**v1.17+:** Multiple Root Bones can now be configured.
 
 ### Exclude Bones
 Exclude the specified bone and all bones below it from control.
@@ -84,6 +91,31 @@ Flag to update physics parameters of each bone every frame. Disabling this will 
 ### Reset Bone Transform When Bone Not Found
 Flag to reset Transform when the controlled bone is not found. Generally recommended to disable.
 
+### Skeletal Component Movement Scale
+*Added in v1.19*
+
+Adjusts the influence of SkeletalMeshComponent movement on physics simulation. Useful for adjusting behavior on elevators and moving platforms.
+
+---
+
+## Simulation Space
+
+*Added in v1.19*
+
+Configure the coordinate system for physics simulation.
+
+### Simulation Space
+Select the coordinate system for simulation.
+
+| Value | Description |
+|-------|-------------|
+| Component Space | Component coordinate system (traditional behavior) |
+| World Space | World coordinate system |
+| Base Bone Space | Base bone coordinate system |
+
+**Use Case:**
+- When the root bone rotates 180 degrees within a single frame, using World Space or Base Bone Space provides more stable results.
+
 ---
 
 ## Curve Data
@@ -129,14 +161,28 @@ Capsule collision.
 ### Planar Limits
 Planar collision.
 
+### Box Limits
+*Debug visualization added in v1.20*
+
+Box collision.
+
 ### Limits Data Asset
 Collision settings (DataAsset version). Recommended when you want to reuse settings across AnimNodes or ABPs.
 
+**v1.16+:** Bone selection improved from text input to hierarchy menu. Export button for Limits added.
+
+### Collision Auto Generation
+*Added in v1.17*
+
+Feature to automatically generate collision shapes.
+
 ---
 
-## Bone Constraint (Experimental)
+## Bone Constraint
 
-Experimental feature to maintain distance between bones. Useful for skirts.
+*Added in v1.14, promoted to Production Ready in v1.19*
+
+Uses XPBD (Extended Position-Based Dynamics) to maintain distance between bones. Useful for preventing adjacent bone chains (such as in skirts) from separating too much.
 
 ### Global Compliance Type
 Stiffness type used in Bone Constraint.
@@ -154,7 +200,22 @@ Flag to automatically process dummy bones when end bones are subject to BoneCons
 Sets bone pairs to be processed by BoneConstraint. Used when you want to maintain distance between bones, such as skirts.
 
 ### Bone Constraints Data Asset
-BoneConstraint settings (DataAsset version). Recommended when reusing settings across AnimNodes or ABPs.
+BoneConstraint settings (DataAsset version). Recommended when reusing settings across AnimNodes or ABPs. Also supports regex-based bone configuration.
+
+---
+
+## Sync Bone
+
+*Added in v1.20*
+
+Feature to apply reference bone displacement to target bones. Useful for solving problems like skirt leg penetration.
+
+### Overview
+Sync Bone synchronizes target bones (e.g., skirt bones) with the movement of specified reference bones (e.g., leg bones). This allows you to reduce penetration issues without separately configuring ControlRig or PoseDriver.
+
+### Use Cases
+- Solving skirt penetrating legs
+- Solving capes penetrating body
 
 ---
 
@@ -165,11 +226,37 @@ External force settings.
 ### Gravity
 External forces (gravity, etc.).
 
+### Use Legacy Gravity
+*Added in v1.20*
+
+Flag to use legacy gravity processing. Enable this if you want to maintain previous behavior after v1.20's improved gravity processing.
+
+### Use Gravity Direction in World Space
+*Added in v1.20*
+
+Flag to use gravity direction in world space.
+
+### Use Default Gravity Z Project Setting
+*Added in v1.20*
+
+Flag to multiply the DefaultGravityZ value from project settings with gravity.
+
+### Simple External Force
+Simple external force vector. Use when you want to apply a constant force separately from gravity.
+
+### Use World Space Simple External Force
+Flag to process Simple External Force in world coordinate system.
+
 ### Enable Wind
 Enable wind influence from WindDirectionalSource. Intended for use with Cloth and SpeedTree.
 
 ### Wind Scale
 Wind influence from WindDirectionalSource.
+
+### Wind Direction Noise
+*Added in v1.19*
+
+Adds noise to wind direction. Prevents unnatural appearance when camera direction matches wind direction.
 
 ### External Forces
 External force presets. You can add custom presets in C++ (Instanced Struct).
@@ -246,6 +333,48 @@ Curve-based external force preset.
 - **Substep Count:** Number of time divisions
 - **Time Scale:** Scale of time
 - **Force Rate By Bone Length Rate:** Corrects Force Rate applied to each bone
+
+---
+
+## AnimNotify
+
+Features for integration with animations.
+
+### AnimNotifyState: Set Alpha
+*Added in v1.20*
+
+Override the Alpha value of KawaiiPhysics node during specific animation segments. Use when you want to temporarily disable physics effects.
+
+**Use Cases:**
+- Disable physics during specific animations
+- Reduce physics effects during cutscenes
+
+---
+
+## Gameplay Tag
+
+### KawaiiPhysics Tag
+Tag for identifying/filtering KawaiiPhysics nodes from AnimNotify or external systems. Useful when you need to target specific nodes when using multiple KawaiiPhysics nodes.
+
+---
+
+## Debug & Console Variables
+
+*Added in v1.16*
+
+### Console Variables
+
+| Variable | Description |
+|----------|-------------|
+| `a.AnimNode.KawaiiPhysics.Enable` | Enable/disable KawaiiPhysics |
+| `a.AnimNode.KawaiiPhysics.Debug` | Enable/disable debug display |
+| `a.AnimNode.KawaiiPhysics.Debug.LengthRate` | Debug display for length ratio |
+
+### Debug Visualization
+*Extended in v1.20*
+
+- Added visualization for Box and Plane collisions
+- Line thickness can be adjusted via console variables
 
 ---
 

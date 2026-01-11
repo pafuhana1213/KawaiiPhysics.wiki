@@ -56,7 +56,9 @@ If the skirt has multiple bone chains:
 
 ## Bone Constraint (Maintaining Bone Distance)
 
-To prevent adjacent bone chains from separating too much, use **Bone Constraint** (experimental feature).
+To prevent adjacent bone chains from separating too much, use **Bone Constraint**.
+
+**Note:** Promoted to Production Ready in v1.19.
 
 ### Setup Method
 
@@ -76,15 +78,47 @@ To prevent adjacent bone chains from separating too much, use **Bone Constraint*
 
 ### Notes
 
-- Bone Constraint is an experimental feature
 - May increase processing load
 - Use DataAsset to share settings across multiple AnimBPs
+- Supports regex-based bone configuration
 
 ---
 
-## Preventing Leg Penetration
+## Sync Bone (Leg Penetration Solution)
+
+*Added in v1.20*
+
+**Sync Bone** is a feature that synchronizes skirt bones with the movement of reference bones (such as legs). This allows you to implement penetration countermeasures that previously required ControlRig or PoseDriver, all within the KawaiiPhysics node.
+
+### How It Works
+
+Applies the displacement from reference pose of the source bone (Source Bone) to the target bones (Target Bones).
+
+### Setup Method
+
+1. Open **Sync Bones** section
+2. **Source Bone:** Set the reference bone (e.g., `thigh_L`)
+3. **Target Bones:** Set the skirt bones to be affected
+4. **Distance / Ratio / Amount:** Configure movement adjustment parameters
+
+### Use Cases
+
+- Skirt rises when leg is lifted
+- Skirt follows leg movement during walking
+
+### Benefits
+
+- No additional ControlRig or PoseDriver setup required
+- Self-contained within KawaiiPhysics node
+- Naturally integrates with physics simulation
+
+---
+
+## Preventing Leg Penetration (Collision)
 
 Prevent legs from penetrating the skirt during walking.
+
+**Tip:** Combining with the **Sync Bone** feature added in v1.20 provides more natural results.
 
 ### Using Capsule Limits
 

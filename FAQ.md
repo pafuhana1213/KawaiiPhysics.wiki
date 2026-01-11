@@ -23,7 +23,9 @@
 
 ### Q: 対応しているUnreal Engineのバージョンは？
 
-**A:** UE 4.27以降に対応しています。UE5も完全対応しています。
+**A:**
+- **UE 5.3〜5.7:** フルサポート（v1.20.0）
+- **UE 4.27:** レガシー対応（v1.11.1）
 
 ---
 
@@ -147,8 +149,18 @@
 
 **A:** 以下の方法があります：
 
-1. **Bone Constraint**（実験的機能）を使用
+1. **Bone Constraint** を使用（v1.19でProduction Readyに昇格）
 2. 複数のKawaiiPhysicsノードを直列に配置
+
+### Q: スカートが足を貫通する
+
+**A:** v1.20で追加された **Sync Bone** 機能を使用してください。参照ボーン（足）の動きに応じてスカートボーンを同期させることで、貫通問題を軽減できます。従来のControlRigやPoseDriverでの実装が不要になります。
+
+コリジョン（Capsule Limits）と併用するとより効果的です。
+
+### Q: 特定のアニメーション中だけ物理を無効にしたい
+
+**A:** v1.20で追加された **AnimNotifyState: Set Alpha** を使用してください。アニメーションの特定区間でKawaiiPhysicsのAlpha値をオーバーライドできます。
 
 ### Q: Curveデータの使い方がわからない
 
@@ -159,9 +171,21 @@
 
 例: Damping Curveで末端ほど減衰を弱くする場合、X=0で Y=1、X=1で Y=0.5 に設定。
 
+### Q: エレベーターや移動プラットフォームで揺れが荒ぶる
+
+**A:** v1.19で追加された以下の機能を使用してください：
+
+1. **Simulation Space** を World Space または Base Bone Space に変更
+2. **Skeletal Component Movement Scale** で移動量の影響度を調整
+
+### Q: キャラクターが急に180度回転すると揺れがおかしくなる
+
+**A:** **Simulation Space** を World Space または Base Bone Space に変更してください。従来のComponent Spaceでは1フレーム内での大きな回転に対応できませんでした。
+
 ---
 
 ## 解決しない場合
 
-- [GitHub Issues](https://github.com/pafuhana1213/KawaiiPhysics/issues) で質問
+- [GitHub Discussions](https://github.com/pafuhana1213/KawaiiPhysics/discussions) で質問・相談
+- [GitHub Issues](https://github.com/pafuhana1213/KawaiiPhysics/issues) でバグ報告
 - [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics) で情報共有
