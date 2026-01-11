@@ -8,6 +8,25 @@ KawaiiPhysicsは**35作品以上**の商用タイトルで採用されていま�
 
 ---
 
+## 2026
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=VTTfUC4MUZs">
+<img src="https://img.youtube.com/vi/VTTfUC4MUZs/mqdefault.jpg" width="280"><br>
+<b>ドラゴンクエストVII Reimagined</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
+</td>
+<td align="center" width="33%">
+</td>
+</tr>
+</table>
+
+---
+
 ## 2025
 
 <table>
@@ -304,6 +323,9 @@ KawaiiPhysicsは**35作品以上**の商用タイトルで採用されていま�
 
 <details>
 <summary>著作権表示一覧（クリックで展開）</summary>
+
+### 2026
+- ドラゴンクエストVII Reimagined: © SQUARE ENIX
 
 ### 2025
 - Ninja Gaiden 2 Black: ©KOEI TECMO GAMES. All rights reserved.

@@ -8,6 +8,25 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 ---
 
+## 2026
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=VTTfUC4MUZs">
+<img src="https://img.youtube.com/vi/VTTfUC4MUZs/mqdefault.jpg" width="280"><br>
+<b>DRAGON QUEST VII Reimagined</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
+</td>
+<td align="center" width="33%">
+</td>
+</tr>
+</table>
+
+---
+
 ## 2025
 
 <table>
@@ -304,6 +323,9 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 <details>
 <summary>Copyright notices (click to expand)</summary>
+
+### 2026
+- DRAGON QUEST VII Reimagined: © SQUARE ENIX
 
 ### 2025
 - Ninja Gaiden 2 Black: ©KOEI TECMO GAMES. All rights reserved.
