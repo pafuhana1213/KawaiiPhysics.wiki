@@ -14,6 +14,16 @@
 
 ## 用途別チュートリアル
 
+### [Tips - オススメ機能紹介](Tips)
+
+便利な機能やテクニックを紹介します。
+
+- Dummy Bone - 末端ボーンの制御改善
+- Curve Data - ボーン位置に応じたパラメータ変化
+- Bone Constraint - ボーン間距離の維持
+- Sync Bone - 貫通対策
+- External Forces - 外力プリセット
+
 ### [髪の物理設定](Tutorial-Hair)
 
 髪揺れの設定方法を解説します。

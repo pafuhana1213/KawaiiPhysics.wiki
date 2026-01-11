@@ -14,6 +14,16 @@ If you haven't used KawaiiPhysics before, please see [Quick Start](Quick-Start-e
 
 ## Tutorials by Use Case
 
+### [Tips - Recommended Features](Tips-en)
+
+Useful features and techniques.
+
+- Dummy Bone - Improve end bone control
+- Curve Data - Vary parameters by bone position
+- Bone Constraint - Maintain bone chain distance
+- Sync Bone - Penetration countermeasures
+- External Forces - External force presets
+
 ### [Hair Physics Setup](Tutorial-Hair-en)
 
 How to set up hair physics.
