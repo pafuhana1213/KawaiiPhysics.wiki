@@ -65,7 +65,7 @@ Used in **30+ commercial titles**!
 | Source | Type | Description |
 |--------|------|-------------|
 | [Fab](https://www.fab.com/listings/41c7f04b-7fce-44ef-ab72-b29869354b26) | Paid, Priority Support | Install via Epic Games Launcher |
-| [GitHub](https://github.com/pafuhana1213/KawaiiPhysics) | Free | Clone repository and place in Plugins folder |
+| [GitHub](https://github.com/pafuhana1213/KawaiiPhysics) | Free | Clone repository and place in Plugins folder (Source build required) |
 | [GitHub Releases](https://github.com/pafuhana1213/KawaiiPhysics/releases) | Free | Download zip and place in Plugins folder |
 | [Booth](https://pafuhana1213.booth.pm/items/6275096) | Free | Download and place in Plugins folder |
 
