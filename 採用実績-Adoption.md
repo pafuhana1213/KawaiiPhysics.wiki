@@ -10,20 +10,9 @@ KawaiiPhysicsは**35作品以上**の商用タイトルで採用されていま�
 
 ## 2026
 
-<table width="100%">
-<tr>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
-<img src="https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg" width="280"><br>
-<b>ドラゴンクエストVII Reimagined</b></a><br>
-<sub>SQUARE ENIX</sub>
-</td>
-<td align="center" width="33%">
-</td>
-<td align="center" width="33%">
-</td>
-</tr>
-</table>
+| | | |
+|:---:|:---:|:---:|
+| [![](https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg)](https://www.youtube.com/watch?v=pJJdXusrAzg)<br>**ドラゴンクエストVII Reimagined**<br><sub>SQUARE ENIX</sub> | | |
 
 ---
 
@@ -300,24 +289,9 @@ KawaiiPhysicsは**35作品以上**の商用タイトルで採用されていま�
 
 ## 2020
 
-<table width="100%">
-<tr>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=xtzsuQgSPsU">
-<img src="https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg" width="280"><br>
-<b>BLUE PROTOCOL</b></a><br>
-<sub>Bandai Namco Online / Bandai Namco Studios</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=_sQhI6W1Vpo">
-<img src="https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg" width="280"><br>
-<b>聖剣伝説3 TRIALS of MANA</b></a><br>
-<sub>SQUARE ENIX</sub>
-</td>
-<td align="center" width="33%">
-</td>
-</tr>
-</table>
+| | | |
+|:---:|:---:|:---:|
+| [![](https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br>**BLUE PROTOCOL**<br><sub>Bandai Namco Online / Bandai Namco Studios</sub> | [![](https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br>**聖剣伝説3 TRIALS of MANA**<br><sub>SQUARE ENIX</sub> | |
 
 ---
 
