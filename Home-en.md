@@ -62,22 +62,12 @@ Used in **30+ commercial titles**!
 
 ## Installation
 
-### Fab (Paid, Priority Support)
-1. Purchase from [Fab](https://www.fab.com/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)
-2. Install via Epic Games Launcher
-3. Enable in Project Plugins
-
-### Booth (Free)
-1. Download from [Booth](https://pafuhana1213.booth.pm/items/6275096)
-2. Place in Plugins folder
-
-### GitHub Releases (Free)
-1. Download zip for your UE version from [Releases](https://github.com/pafuhana1213/KawaiiPhysics/releases)
-2. Extract and place in Plugins folder
-
-### GitHub (Source Build)
-1. Clone the [repository](https://github.com/pafuhana1213/KawaiiPhysics)
-2. Place in Plugins folder
+| Source | Type | Description |
+|--------|------|-------------|
+| [Fab](https://www.fab.com/listings/41c7f04b-7fce-44ef-ab72-b29869354b26) | Paid, Priority Support | Install via Epic Games Launcher |
+| [GitHub](https://github.com/pafuhana1213/KawaiiPhysics) | Free | Clone repository and place in Plugins folder |
+| [GitHub Releases](https://github.com/pafuhana1213/KawaiiPhysics/releases) | Free | Download zip and place in Plugins folder |
+| [Booth](https://pafuhana1213.booth.pm/items/6275096) | Free | Download and place in Plugins folder |
 
 ---
 
