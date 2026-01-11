@@ -8,7 +8,7 @@ This guide explains the basic setup of KawaiiPhysics.
 
 ## Prerequisites
 
-- Unreal Engine 4.27 or later
+- Unreal Engine 5.3 or later
 - Basic knowledge of Animation Blueprint
 
 ---

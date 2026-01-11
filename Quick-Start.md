@@ -8,7 +8,7 @@
 
 ## 前提条件
 
-- Unreal Engine 4.27以降
+- Unreal Engine 5.3以降
 - Animation Blueprintの基本的な知識
 
 ---
