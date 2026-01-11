@@ -62,9 +62,18 @@ Used in **30+ commercial titles**!
 
 ## Installation
 
-### Epic Games Launcher (Marketplace)
-1. Install from [Unreal Marketplace](https://www.unrealengine.com/marketplace/en-US/product/kawaii-physics)
-2. Enable in Project Plugins
+### Fab (Paid, with Support)
+1. Purchase from [Fab](https://www.fab.com/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)
+2. Install via Epic Games Launcher
+3. Enable in Project Plugins
+
+### Booth (Paid, with Support)
+1. Purchase from [Booth](https://pafuhana1213.booth.pm/items/6275096)
+2. Place downloaded files in Plugins folder
+
+### GitHub Releases (Free)
+1. Download zip for your UE version from [Releases](https://github.com/pafuhana1213/KawaiiPhysics/releases)
+2. Extract and place in Plugins folder
 
 ### GitHub (Source Build)
 1. Clone the [repository](https://github.com/pafuhana1213/KawaiiPhysics)
@@ -75,7 +84,8 @@ Used in **30+ commercial titles**!
 ## Links
 
 - [GitHub Repository](https://github.com/pafuhana1213/KawaiiPhysics)
-- [Unreal Marketplace](https://www.unrealengine.com/marketplace/en-US/product/kawaii-physics)
+- [Fab](https://www.fab.com/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)
+- [Booth](https://pafuhana1213.booth.pm/items/6275096)
 - [#KawaiiPhysics (Twitter/X)](https://twitter.com/search?q=%23kawaiiphysics)
 
 ---

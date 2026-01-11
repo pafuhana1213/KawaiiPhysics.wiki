@@ -62,11 +62,20 @@ KawaiiPhysicsは、髪、スカート、胸など、様々な部位の揺れ物�
 
 ## インストール
 
-### Epic Games Launcher (Marketplace)
-1. [Unreal Marketplace](https://www.unrealengine.com/marketplace/ja/product/kawaii-physics)からインストール
-2. プロジェクトのPluginsで有効化
+### Fab（有料・サポート付き）
+1. [Fab](https://www.fab.com/ja/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)から購入
+2. Epic Games Launcherでインストール
+3. プロジェクトのPluginsで有効化
 
-### GitHub (ソースビルド)
+### Booth（有料・サポート付き）
+1. [Booth](https://pafuhana1213.booth.pm/items/6275096)から購入
+2. ダウンロードしたファイルをPluginsフォルダに配置
+
+### GitHub Releases（無料）
+1. [Releases](https://github.com/pafuhana1213/KawaiiPhysics/releases)から対応UEバージョンのzipをダウンロード
+2. 解凍してPluginsフォルダに配置
+
+### GitHub（ソースビルド）
 1. [リポジトリ](https://github.com/pafuhana1213/KawaiiPhysics)をクローン
 2. Pluginsフォルダに配置
 
@@ -75,7 +84,8 @@ KawaiiPhysicsは、髪、スカート、胸など、様々な部位の揺れ物�
 ## リンク
 
 - [GitHub Repository](https://github.com/pafuhana1213/KawaiiPhysics)
-- [Unreal Marketplace](https://www.unrealengine.com/marketplace/ja/product/kawaii-physics)
+- [Fab](https://www.fab.com/ja/listings/41c7f04b-7fce-44ef-ab72-b29869354b26)
+- [Booth](https://pafuhana1213.booth.pm/items/6275096)
 - [#KawaiiPhysics (Twitter/X)](https://twitter.com/search?q=%23kawaiiphysics)
 
 ---
