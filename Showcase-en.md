@@ -2,9 +2,68 @@
 
 [日本語版](%E6%8E%A1%E7%94%A8%E5%AE%9F%E7%B8%BE-Adoption)
 
-KawaiiPhysics is used in **30+ commercial titles**!
+KawaiiPhysics is used in **35+ commercial titles**!
 
 Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics)!
+
+---
+
+## 2025
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=45eAlLDQA6I">
+<img src="https://img.youtube.com/vi/45eAlLDQA6I/mqdefault.jpg" width="280"><br>
+<b>Ninja Gaiden 2 Black</b></a><br>
+<sub>Team NINJA / KOEI TECMO</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=uBBsQiifm5w">
+<img src="https://img.youtube.com/vi/uBBsQiifm5w/mqdefault.jpg" width="280"><br>
+<b>Fatal Fury: City of the Wolves</b></a><br>
+<sub>SNK CORPORATION</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=XJZ-VX4QSw8">
+<img src="https://img.youtube.com/vi/XJZ-VX4QSw8/mqdefault.jpg" width="280"><br>
+<b>Dolls Nest</b></a><br>
+<sub>Nitroplus</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=ejgW-upPMgk">
+<img src="https://img.youtube.com/vi/ejgW-upPMgk/mqdefault.jpg" width="280"><br>
+<b>Clair Obscur: Expedition 33</b></a><br>
+<sub>Sandfall Interactive / Kepler Interactive</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=6WuqxGg0yek">
+<img src="https://img.youtube.com/vi/6WuqxGg0yek/mqdefault.jpg" width="280"><br>
+<b>METAL GEAR SOLID Δ: SNAKE EATER</b></a><br>
+<sub>KONAMI</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=0OqTeE3y1x0">
+<img src="https://img.youtube.com/vi/0OqTeE3y1x0/mqdefault.jpg" width="280"><br>
+<b>SILENT HILL f</b></a><br>
+<sub>KONAMI</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=Ks_Uxuhz6nc">
+<img src="https://img.youtube.com/vi/Ks_Uxuhz6nc/mqdefault.jpg" width="280"><br>
+<b>Sonic Racing: CrossWorlds</b></a><br>
+<sub>SEGA</sub>
+</td>
+<td align="center">
+</td>
+<td align="center">
+</td>
+</tr>
+</table>
 
 ---
 
@@ -12,12 +71,6 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 <table>
 <tr>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=uBBsQiifm5w">
-<img src="https://img.youtube.com/vi/uBBsQiifm5w/mqdefault.jpg" width="280"><br>
-<b>Fatal Fury: City of the Wolves</b></a><br>
-<sub>SNK CORPORATION</sub>
-</td>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=O56vQEZ_j8w">
 <img src="https://img.youtube.com/vi/O56vQEZ_j8w/mqdefault.jpg" width="280"><br>
@@ -252,8 +305,16 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <details>
 <summary>Copyright notices (click to expand)</summary>
 
-### 2024
+### 2025
+- Ninja Gaiden 2 Black: ©KOEI TECMO GAMES. All rights reserved.
 - Fatal Fury: City of the Wolves: © SNK CORPORATION ALL RIGHTS RESERVED.
+- Dolls Nest: ©Nitroplus
+- Clair Obscur: Expedition 33: ©2025 Sandfall Interactive SAS - Published by Kepler Interactive Limited.
+- METAL GEAR SOLID Δ: SNAKE EATER: ©Konami Digital Entertainment
+- SILENT HILL f: ©Konami Digital Entertainment
+- Sonic Racing: CrossWorlds: ©SEGA. All rights reserved.
+
+### 2024
 - Romancing SaGa 2: Revenge of the Seven: © SQUARE ENIX
 - VISIONS of MANA: © SQUARE ENIX
 - Wuthering Waves: ©KURO GAMES. ALL RIGHTS RESERVED.
