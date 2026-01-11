@@ -1,6 +1,6 @@
 # Showcase
 
-[日本語版](Showcase)
+[日本語版](%E6%8E%A1%E7%94%A8%E5%AE%9F%E7%B8%BE-Adoption)
 
 KawaiiPhysics is used in **30+ commercial titles**!
 
