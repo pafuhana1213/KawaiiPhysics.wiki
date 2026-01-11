@@ -13,8 +13,8 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=VTTfUC4MUZs">
-<img src="https://img.youtube.com/vi/VTTfUC4MUZs/mqdefault.jpg" width="280"><br>
+<a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
+<img src="https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg" width="280"><br>
 <b>DRAGON QUEST VII Reimagined</b></a><br>
 <sub>SQUARE ENIX</sub>
 </td>
@@ -102,14 +102,14 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <b>VISIONS of MANA</b></a><br>
 <sub>SQUARE ENIX</sub>
 </td>
-</tr>
-<tr>
-<td align="center">
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=jeIouRAxR1E">
 <img src="https://img.youtube.com/vi/jeIouRAxR1E/mqdefault.jpg" width="280"><br>
 <b>Wuthering Waves</b></a><br>
 <sub>KURO GAMES</sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=SdfD9pDXvow">
 <img src="https://img.youtube.com/vi/SdfD9pDXvow/mqdefault.jpg" width="280"><br>
@@ -121,6 +121,8 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <img src="https://img.youtube.com/vi/mOkfVX-eHIQ/mqdefault.jpg" width="280"><br>
 <b>SAND LAND</b></a><br>
 <sub>Bandai Namco Entertainment</sub>
+</td>
+<td align="center">
 </td>
 </tr>
 <tr>
