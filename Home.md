@@ -33,7 +33,7 @@ KawaiiPhysicsは、髪、スカート、胸など、様々な部位の揺れ物�
 | Stellar Blade | Lies of P | 餓狼伝説 City of the Wolves |
 | 真・女神転生V | SCARLET NEXUS | GRANBLUE FANTASY VERSUS -RISING- |
 
-[**全ての採用実績を見る →**](Showcase)
+[**全ての採用実績を見る →**](採用実績-Adoption)
 
 ---
 

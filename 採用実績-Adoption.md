@@ -1,148 +1,301 @@
-## X (Twitter)
-[#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics&src=typed_query&f=live)
+# 採用実績 / Showcase
 
-## 餓狼伝説 City of the Wolves
-[![](https://img.youtube.com/vi/uBBsQiifm5w/0.jpg)](https://www.youtube.com/watch?v=uBBsQiifm5w)　　   
-公式サイト：https://www.snk-corp.co.jp/official/fatalfury-cotw/  
-© SNK CORPORATION ALL RIGHTS RESERVED.  
+[English version](Showcase-en)
 
-## ロマンシング サガ2 リベンジオブザセブン
-[![](https://img.youtube.com/vi/O56vQEZ_j8w/0.jpg)](https://www.youtube.com/watch?v=O56vQEZ_j8w)   
-公式サイト：https://www.jp.square-enix.com/rs2r/  
-© SQUARE ENIX  
+KawaiiPhysicsは**30作品以上**の商用タイトルで採用されています！
 
-## 聖剣伝説 VISIONS of MANA
-[![](https://img.youtube.com/vi/k7MGvDzHJ00/0.jpg)](https://www.youtube.com/watch?v=k7MGvDzHJ00)  
-公式サイト：https://www.jp.square-enix.com/seiken_vom/index.html  
-© SQUARE ENIX
+あなたの作品も [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics) で共有してください。
 
-## 鳴潮 (Wuthering Waves)
-[![](https://img.youtube.com/vi/jeIouRAxR1E/0.jpg)](https://www.youtube.com/watch?v=jeIouRAxR1E)  
-公式サイト：https://wutheringwaves.kurogames.com/jp/  
-©KURO GAMES. ALL RIGHTS RESERVED.
+---
 
-## Stellar Blade
-[![](https://img.youtube.com/vi/SdfD9pDXvow/0.jpg)](https://www.youtube.com/watch?v=SdfD9pDXvow)   
-公式サイト：https://www.playstation.com/ja-jp/games/stellar-blade/  
-©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
+## 2024
 
-## SAND LAND
-[![](https://img.youtube.com/vi/mOkfVX-eHIQ/0.jpg)](https://www.youtube.com/watch?v=mOkfVX-eHIQ)  
-公式サイト：https://sandland-g.bn-ent.net/  
-©バード・スタジオ／集英社 ©Bandai Namco Entertainment Inc.
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=uBBsQiifm5w">
+<img src="https://img.youtube.com/vi/uBBsQiifm5w/mqdefault.jpg" width="280"><br>
+<b>餓狼伝説 City of the Wolves</b></a><br>
+<sub>SNK CORPORATION</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=O56vQEZ_j8w">
+<img src="https://img.youtube.com/vi/O56vQEZ_j8w/mqdefault.jpg" width="280"><br>
+<b>ロマンシング サガ2 リベンジオブザセブン</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=k7MGvDzHJ00">
+<img src="https://img.youtube.com/vi/k7MGvDzHJ00/mqdefault.jpg" width="280"><br>
+<b>聖剣伝説 VISIONS of MANA</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=jeIouRAxR1E">
+<img src="https://img.youtube.com/vi/jeIouRAxR1E/mqdefault.jpg" width="280"><br>
+<b>鳴潮 (Wuthering Waves)</b></a><br>
+<sub>KURO GAMES</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=SdfD9pDXvow">
+<img src="https://img.youtube.com/vi/SdfD9pDXvow/mqdefault.jpg" width="280"><br>
+<b>Stellar Blade</b></a><br>
+<sub>SHIFT UP / SIE</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=mOkfVX-eHIQ">
+<img src="https://img.youtube.com/vi/mOkfVX-eHIQ/mqdefault.jpg" width="280"><br>
+<b>SAND LAND</b></a><br>
+<sub>Bandai Namco Entertainment</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=ZPVuFRzHsFU">
+<img src="https://img.youtube.com/vi/ZPVuFRzHsFU/mqdefault.jpg" width="280"><br>
+<b>プリンセスピーチ Showtime!</b></a><br>
+<sub>Nintendo</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=yQBy6JXQ78U">
+<img src="https://img.youtube.com/vi/yQBy6JXQ78U/mqdefault.jpg" width="280"><br>
+<b>ペルソナ3 リロード</b></a><br>
+<sub>ATLUS / SEGA</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=C06OoAdE7-w">
+<img src="https://img.youtube.com/vi/C06OoAdE7-w/mqdefault.jpg" width="280"><br>
+<b>呪術廻戦 戦華双乱</b></a><br>
+<sub>Bandai Namco Entertainment</sub>
+</td>
+</tr>
+</table>
 
-## プリンセスピーチ Showtime!
-[![](https://img.youtube.com/vi/ZPVuFRzHsFU/0.jpg)](https://www.youtube.com/watch?v=ZPVuFRzHsFU)  
-公式サイト：https://www.nintendo.com/jp/switch/amjja/index.html  
-©Nintendo
+---
 
-## ペルソナ3 リロード
-[![](https://img.youtube.com/vi/yQBy6JXQ78U/0.jpg)](https://www.youtube.com/watch?v=yQBy6JXQ78U)  
-公式サイト：https://p3re.jp/  
-©ATLUS ©SEGA All rights reserved.
+## 2023
 
-## 呪術廻戦 戦華双乱
-[![](https://img.youtube.com/vi/C06OoAdE7-w/0.jpg)](https://www.youtube.com/watch?v=C06OoAdE7-w)  
-公式サイト：https://jj-senkasouran.bn-ent.net/  
-©芥見下々／集英社・呪術廻戦製作委員会 ©2021「劇場版 呪術廻戦 0」製作委員会 ©芥見下々／集英社 ©Bandai Namco Entertainment Inc.
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=uspZCOUWfRY">
+<img src="https://img.youtube.com/vi/uspZCOUWfRY/mqdefault.jpg" width="280"><br>
+<b>TEKKEN 8</b></a><br>
+<sub>Bandai Namco Entertainment</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=pKKFK-luWOw">
+<img src="https://img.youtube.com/vi/pKKFK-luWOw/mqdefault.jpg" width="280"><br>
+<b>グランブルーファンタジーヴァーサス -ライジング-</b></a><br>
+<sub>Cygames / ARC SYSTEM WORKS</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=kXZoKdr-xeo">
+<img src="https://img.youtube.com/vi/kXZoKdr-xeo/mqdefault.jpg" width="280"><br>
+<b>Lies of P</b></a><br>
+<sub>NEOWIZ</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=RGI05R8P_0Y">
+<img src="https://img.youtube.com/vi/RGI05R8P_0Y/mqdefault.jpg" width="280"><br>
+<b>超探偵事件簿 レインコード</b></a><br>
+<sub>Spike Chunsoft</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=3Ofz97sZ6ZI">
+<img src="https://img.youtube.com/vi/3Ofz97sZ6ZI/mqdefault.jpg" width="280"><br>
+<b>なつもん！ 20世紀の夏休み</b></a><br>
+<sub>Spike Chunsoft</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=alvGKkvz-a8">
+<img src="https://img.youtube.com/vi/alvGKkvz-a8/mqdefault.jpg" width="280"><br>
+<b>FREDERICA</b></a><br>
+<sub>Marvelous</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=hMkJWe4nlIQ">
+<img src="https://img.youtube.com/vi/hMkJWe4nlIQ/mqdefault.jpg" width="280"><br>
+<b>Tower of Fantasy（幻塔）</b></a><br>
+<sub>Hotta Studio / Proxima Beta</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=jHP8bx_IXPQ">
+<img src="https://img.youtube.com/vi/jHP8bx_IXPQ/mqdefault.jpg" width="280"><br>
+<b>NANASHI Sing up vol.1</b></a><br>
+<sub>774inc.</sub>
+</td>
+<td align="center">
+</td>
+</tr>
+</table>
 
-## グランブルーファンタジーヴァーサス -ライジング-
-[![](https://img.youtube.com/vi/pKKFK-luWOw/0.jpg)](https://www.youtube.com/watch?v=pKKFK-luWOw)  
-公式サイト：https://rising.granbluefantasy.jp/  
-©Cygames, Inc. Developed by ARC SYSTEM WORKS
+---
 
-## TEKKEN 8
-[![](https://img.youtube.com/vi/uspZCOUWfRY/0.jpg)](https://www.youtube.com/watch?v=uspZCOUWfRY)  
-公式サイト：https://tk8.tekken-official.jp/  
-TEKKEN(TM)8 & (C)Bandai Namco Entertainment Inc.
+## 2022
 
-## Lies of P
-[![](https://img.youtube.com/vi/kXZoKdr-xeo/0.jpg)](https://www.youtube.com/watch?v=kXZoKdr-xeo)  
-公式サイト：https://www.liesofp.com/ja-jp/  
-© NEOWIZ. All Rights Reserved.
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=VVrjFY7bfn0">
+<img src="https://img.youtube.com/vi/VVrjFY7bfn0/mqdefault.jpg" width="280"><br>
+<b>THE KING OF FIGHTERS XV</b></a><br>
+<sub>SNK CORPORATION</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=jGrBvKF8xGw">
+<img src="https://img.youtube.com/vi/jGrBvKF8xGw/mqdefault.jpg" width="280"><br>
+<b>HARVESTELLA</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=MnAkc29rL0U">
+<img src="https://img.youtube.com/vi/MnAkc29rL0U/mqdefault.jpg" width="280"><br>
+<b>ディオフィールドクロニクル</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=pyXh2WjCkJA">
+<img src="https://img.youtube.com/vi/pyXh2WjCkJA/mqdefault.jpg" width="280"><br>
+<b>ブレイブリーデフォルト ブリリアントライツ</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center">
+</td>
+<td align="center">
+</td>
+</tr>
+</table>
 
-## 超探偵事件簿 レインコード
-[![](https://img.youtube.com/vi/RGI05R8P_0Y/0.jpg)](https://www.youtube.com/watch?v=RGI05R8P_0Y)  
-公式サイト：https://www.spike-chunsoft.co.jp/raincode/  
-©Spike Chunsoft Co., Ltd. All Rights Reserved.
+---
 
-## なつもん！ 20世紀の夏休み
-[![](https://img.youtube.com/vi/3Ofz97sZ6ZI/0.jpg)](https://www.youtube.com/watch?v=3Ofz97sZ6ZI)  
-公式サイト：https://www.spike-chunsoft.co.jp/natsumon/  
-©2023 TOYBOX Inc./Millennium Kitchen Co., Ltd
+## 2021
 
-## FREDERICA
-[![](https://img.youtube.com/vi/alvGKkvz-a8/0.jpg)](https://www.youtube.com/watch?v=alvGKkvz-a8)  
-公式サイト：https://www.marv.jp/special/game/frederica/  
-©2023 Marvelous Inc.
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=MX1-vxefI6I">
+<img src="https://img.youtube.com/vi/MX1-vxefI6I/mqdefault.jpg" width="280"><br>
+<b>BRAVELY DEFAULT II</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=bhOp46wNy-Q">
+<img src="https://img.youtube.com/vi/bhOp46wNy-Q/mqdefault.jpg" width="280"><br>
+<b>真・女神転生V</b></a><br>
+<sub>ATLUS / SEGA</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=VZ4pd8huTzk">
+<img src="https://img.youtube.com/vi/VZ4pd8huTzk/mqdefault.jpg" width="280"><br>
+<b>FINAL FANTASY VII THE FIRST SOLDIER</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=aTWgYghqaF8">
+<img src="https://img.youtube.com/vi/aTWgYghqaF8/mqdefault.jpg" width="280"><br>
+<b>No More Heroes III</b></a><br>
+<sub>Marvelous / Grasshopper Manufacture</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=fngwHf3aIGg">
+<img src="https://img.youtube.com/vi/fngwHf3aIGg/mqdefault.jpg" width="280"><br>
+<b>Caligula2</b></a><br>
+<sub>FURYU Corporation</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=xWC2d0ZrOk4">
+<img src="https://img.youtube.com/vi/xWC2d0ZrOk4/mqdefault.jpg" width="280"><br>
+<b>SCARLET NEXUS</b></a><br>
+<sub>Bandai Namco Entertainment</sub>
+</td>
+</tr>
+</table>
 
-## Tower of Fantasy（幻塔）
-[![](https://img.youtube.com/vi/hMkJWe4nlIQ/0.jpg)](https://www.youtube.com/watch?v=hMkJWe4nlIQ)  
-公式サイト：https://www.toweroffantasy-global.com/home.html?lang=ja  
-©2023 Proxima Beta Pte. Ltd. All rights reserved.  ©Hotta Studio. All Rights Reserved.
+---
 
-## NANASHI Sing up vol.1-Sparkle-
-[![](https://img.youtube.com/vi/jHP8bx_IXPQ/0.jpg)](https://www.youtube.com/watch?v=jHP8bx_IXPQ)  
-公式サイト：https://www.774.ai/  
-©774inc.
+## 2020
 
-## THE KING OF FIGHTERS XV
-[![](https://img.youtube.com/vi/VVrjFY7bfn0/0.jpg)](https://www.youtube.com/watch?v=VVrjFY7bfn0)  
-公式サイト：https://www.snk-corp.co.jp/official/kof-xv/index.html  
-©SNK CORPORATION ALL RIGHTS RESERVED.
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=xtzsuQgSPsU">
+<img src="https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg" width="280"><br>
+<b>BLUE PROTOCOL</b></a><br>
+<sub>Bandai Namco Online / Bandai Namco Studios</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=_sQhI6W1Vpo">
+<img src="https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg" width="280"><br>
+<b>聖剣伝説3 TRIALS of MANA</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
+</td>
+</tr>
+</table>
 
-## HARVESTELLA
-[![](https://img.youtube.com/vi/jGrBvKF8xGw/0.jpg)](https://www.youtube.com/watch?v=jGrBvKF8xGw)  
-公式サイト：https://www.jp.square-enix.com/harvestella/  
-© 2022 SQUARE ENIX CO., LTD. All Rights Reserved.  
+---
 
-## ディオフィールドクロニクル  
-[![](https://img.youtube.com/vi/MnAkc29rL0U/0.jpg)](https://www.youtube.com/watch?v=MnAkc29rL0U)  
-公式サイト：https://www.jp.square-enix.com/diofieldchronicle/  
-© 2022 SQUARE ENIX CO., LTD. All Rights Reserved.  
-© Silvertone, Inc.  
+## クレジット
 
-## ブレイブリーデフォルト ブリリアントライツ  
-[![](https://img.youtube.com/vi/pyXh2WjCkJA/0.jpg)](https://www.youtube.com/watch?v=pyXh2WjCkJA)  
-公式サイト：https://www.jp.square-enix.com/bdbl_SP/  
-（C）2022 SQUARE ENIX CO., LTD. All Rights Reserved.  
+<details>
+<summary>著作権表示一覧（クリックで展開）</summary>
 
-## BRAVELY DEFAULT II
-[![](https://img.youtube.com/vi/MX1-vxefI6I/0.jpg)](https://www.youtube.com/watch?v=MX1-vxefI6I)  
-公式サイト：https://www.jp.square-enix.com/bd2/  
-© SQUARE ENIX
-  
-## 真・女神転生V
-[![](https://img.youtube.com/vi/bhOp46wNy-Q/0.jpg)](https://www.youtube.com/watch?v=bhOp46wNy-Q)  
-公式サイト：https://megaten5.jp/  
-（C）ATLUS（C）SEGA All rights reserved.
+### 2024
+- 餓狼伝説 City of the Wolves: © SNK CORPORATION ALL RIGHTS RESERVED.
+- ロマンシング サガ2 リベンジオブザセブン: © SQUARE ENIX
+- 聖剣伝説 VISIONS of MANA: © SQUARE ENIX
+- 鳴潮 (Wuthering Waves): ©KURO GAMES. ALL RIGHTS RESERVED.
+- Stellar Blade: ©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
+- SAND LAND: ©バード・スタジオ／集英社 ©Bandai Namco Entertainment Inc.
+- プリンセスピーチ Showtime!: ©Nintendo
+- ペルソナ3 リロード: ©ATLUS ©SEGA All rights reserved.
+- 呪術廻戦 戦華双乱: ©芥見下々／集英社・呪術廻戦製作委員会 ©2021「劇場版 呪術廻戦 0」製作委員会 ©芥見下々／集英社 ©Bandai Namco Entertainment Inc.
 
-## FINAL FANTASY VII THE FIRST SOLDIER
-[![](https://img.youtube.com/vi/VZ4pd8huTzk/0.jpg)](https://www.youtube.com/watch?v=VZ4pd8huTzk)  
-公式サイト：https://www.ffviifs.com/ja/  
-（C）1997, 2021 SQUARE ENIX CO., LTD. All Rights Reserved.
+### 2023
+- TEKKEN 8: TEKKEN™8 & ©Bandai Namco Entertainment Inc.
+- グランブルーファンタジーヴァーサス -ライジング-: ©Cygames, Inc. Developed by ARC SYSTEM WORKS
+- Lies of P: © NEOWIZ. All Rights Reserved.
+- 超探偵事件簿 レインコード: ©Spike Chunsoft Co., Ltd. All Rights Reserved.
+- なつもん！ 20世紀の夏休み: ©2023 TOYBOX Inc./Millennium Kitchen Co., Ltd
+- FREDERICA: ©2023 Marvelous Inc.
+- Tower of Fantasy: ©2023 Proxima Beta Pte. Ltd. All rights reserved. ©Hotta Studio. All Rights Reserved.
+- NANASHI Sing up vol.1: ©774inc.
 
-## No More Heroes III
-[![](https://img.youtube.com/vi/aTWgYghqaF8/0.jpg)](https://www.youtube.com/watch?v=aTWgYghqaF8)  
-公式サイト：https://nmh.marv.jp/nmh3/  
-©Marvelous Inc. Developed by Grasshopper Manufacture Inc.  
+### 2022
+- THE KING OF FIGHTERS XV: ©SNK CORPORATION ALL RIGHTS RESERVED.
+- HARVESTELLA: © 2022 SQUARE ENIX CO., LTD. All Rights Reserved.
+- ディオフィールドクロニクル: © 2022 SQUARE ENIX CO., LTD. All Rights Reserved. © Silvertone, Inc.
+- ブレイブリーデフォルト ブリリアントライツ: ©2022 SQUARE ENIX CO., LTD. All Rights Reserved.
 
-## Caligula2
-[![](https://img.youtube.com/vi/fngwHf3aIGg/0.jpg)](https://www.youtube.com/watch?v=fngwHf3aIGg)  
-公式サイト：https://www.cs.furyu.jp/caligula2/  
-© FURYU Corporation.
+### 2021
+- BRAVELY DEFAULT II: © SQUARE ENIX
+- 真・女神転生V: ©ATLUS ©SEGA All rights reserved.
+- FINAL FANTASY VII THE FIRST SOLDIER: ©1997, 2021 SQUARE ENIX CO., LTD. All Rights Reserved.
+- No More Heroes III: ©Marvelous Inc. Developed by Grasshopper Manufacture Inc.
+- Caligula2: © FURYU Corporation.
+- SCARLET NEXUS: SCARLET NEXUS & ©BANDAI NAMCO Entertainment Inc.
 
-## SCARLET NEXUS
-[![](https://img.youtube.com/vi/xWC2d0ZrOk4/0.jpg)](https://www.youtube.com/watch?v=xWC2d0ZrOk4)  
-公式サイト：https://snx.bn-ent.net/  
-SCARLET NEXUS &（C）BANDAI NAMCO Entertainment Inc.
+### 2020
+- BLUE PROTOCOL: ©BANDAI NAMCO Online Inc. ©BANDAI NAMCO Studios Inc.
+- 聖剣伝説3 TRIALS of MANA: © 1995, 2020 SQUARE ENIX CO.,LTD. All Rights Reserved.
 
-## BLUE PROTOCOL
-[![](https://img.youtube.com/vi/xtzsuQgSPsU/0.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)  
-公式サイト：https://blue-protocol.com/  
-（C）BANDAI NAMCO Online Inc. （C）BANDAI NAMCO Studios Inc.
+</details>
 
-## 聖剣伝説3 TRIALS of MANA   
-[![](https://img.youtube.com/vi/_sQhI6W1Vpo/0.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)  
-公式サイト：https://www.jp.square-enix.com/seiken3_tom/  
-© 1995, 2020 SQUARE ENIX CO.,LTD. All Rights Reserved.
+---
+
+## リンク
+
+- [#KawaiiPhysics (Twitter/X)](https://twitter.com/search?q=%23kawaiiphysics)
+- [GitHub Repository](https://github.com/pafuhana1213/KawaiiPhysics)

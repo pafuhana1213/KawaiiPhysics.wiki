@@ -33,7 +33,7 @@ Used in **30+ commercial titles**!
 | Stellar Blade | Lies of P | Fatal Fury: City of the Wolves |
 | Shin Megami Tensei V | SCARLET NEXUS | GRANBLUE FANTASY VERSUS -RISING- |
 
-[**View all showcase →**](Showcase-en)
+[**View all showcase →**](採用実績-Adoption)
 
 ---
 

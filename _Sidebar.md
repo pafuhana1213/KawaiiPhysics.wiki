@@ -20,7 +20,7 @@
 - [FAQ](FAQ)
 
 ### Community / コミュニティ
-- [Showcase / 採用実績](Showcase)
+- [Showcase / 採用実績](採用実績-Adoption)
 
 ---
 
