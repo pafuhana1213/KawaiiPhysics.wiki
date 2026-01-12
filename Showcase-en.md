@@ -4,7 +4,7 @@
 
 KawaiiPhysics is used in many amazing projects!
 
-Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics)!
+We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics)!
 
 > **We're looking for adoption reports!**
 >

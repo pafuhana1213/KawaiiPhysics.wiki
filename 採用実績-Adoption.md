@@ -4,7 +4,7 @@
 
 KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されています！
 
-あなたの作品も [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics) で共有してください。
+[#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics) であなたの作品も見せてもらえると嬉しいです！
 
 > **採用情報を募集しています！**
 >
