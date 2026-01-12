@@ -12,7 +12,7 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 | | | |
 |:---:|:---:|:---:|
-| [![](https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg)](https://www.youtube.com/watch?v=pJJdXusrAzg)<br>**DRAGON QUEST VII Reimagined**<br><sub>SQUARE ENIX</sub> | | |
+| [![](https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg)](https://www.youtube.com/watch?v=pJJdXusrAzg)<br>[**DRAGON QUEST VII Reimagined**](https://www.youtube.com/watch?v=pJJdXusrAzg)<br><sub>SQUARE ENIX</sub> | | |
 
 ---
 
@@ -291,7 +291,7 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 | | | |
 |:---:|:---:|:---:|
-| [![](https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br>**BLUE PROTOCOL**<br><sub>Bandai Namco Online / Bandai Namco Studios</sub> | [![](https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br>**Trials of Mana**<br><sub>SQUARE ENIX</sub> | |
+| [![](https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br>[**BLUE PROTOCOL**](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br><sub>Bandai Namco Online / Bandai Namco Studios</sub> | [![](https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br>[**Trials of Mana**](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br><sub>SQUARE ENIX</sub> | |
 
 ---
 

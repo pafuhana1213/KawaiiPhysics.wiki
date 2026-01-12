@@ -12,7 +12,7 @@ KawaiiPhysicsは**35作品以上**の商用タイトルで採用されていま�
 
 | | | |
 |:---:|:---:|:---:|
-| [![](https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg)](https://www.youtube.com/watch?v=pJJdXusrAzg)<br>**ドラゴンクエストVII Reimagined**<br><sub>SQUARE ENIX</sub> | | |
+| [![](https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg)](https://www.youtube.com/watch?v=pJJdXusrAzg)<br>[**ドラゴンクエストVII Reimagined**](https://www.youtube.com/watch?v=pJJdXusrAzg)<br><sub>SQUARE ENIX</sub> | | |
 
 ---
 
@@ -291,7 +291,7 @@ KawaiiPhysicsは**35作品以上**の商用タイトルで採用されていま�
 
 | | | |
 |:---:|:---:|:---:|
-| [![](https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br>**BLUE PROTOCOL**<br><sub>Bandai Namco Online / Bandai Namco Studios</sub> | [![](https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br>**聖剣伝説3 TRIALS of MANA**<br><sub>SQUARE ENIX</sub> | |
+| [![](https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br>[**BLUE PROTOCOL**](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br><sub>Bandai Namco Online / Bandai Namco Studios</sub> | [![](https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br>[**聖剣伝説3 TRIALS of MANA**](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br><sub>SQUARE ENIX</sub> | |
 
 ---
 
