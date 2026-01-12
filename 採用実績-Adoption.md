@@ -26,7 +26,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <sub>SQUARE ENIX</sub>
 </td>
 <td align="center" width="33%">
-&nbsp;
+empty
 </td>
 <td align="center" width="33%">
 &nbsp;
