@@ -17,9 +17,20 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2026
 
-| | | |
-|:---:|:---:|:---:|
-| [![](https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg)](https://www.youtube.com/watch?v=pJJdXusrAzg)<br>[**DRAGON QUEST VII Reimagined**](https://www.youtube.com/watch?v=pJJdXusrAzg)<br><sub>SQUARE ENIX</sub> | | |
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
+<img src="https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg" width="280"><br>
+<b>DRAGON QUEST VII Reimagined</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
+</td>
+<td align="center" width="33%">
+</td>
+</tr>
+</table>
 
 ---
 
@@ -332,9 +343,20 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2020
 
-| | | |
-|:---:|:---:|:---:|
-| [![](https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br>[**Trials of Mana**](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br><sub>SQUARE ENIX</sub> | | |
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=_sQhI6W1Vpo">
+<img src="https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg" width="280"><br>
+<b>Trials of Mana</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
+</td>
+<td align="center" width="33%">
+</td>
+</tr>
+</table>
 
 ---
 
