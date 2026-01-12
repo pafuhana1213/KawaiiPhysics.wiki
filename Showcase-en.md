@@ -142,8 +142,8 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <td align="center">
 <a href="https://www.youtube.com/watch?v=GIbbEzX96NQ">
 <img src="https://img.youtube.com/vi/GIbbEzX96NQ/mqdefault.jpg" width="280"><br>
-<b>Toraera / Albee (official)</b></a><br>
-<sub>Monster Strike</sub>
+<b>Toraera / Albee</b></a><br>
+<sub>MIXI</sub>
 </td>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=ZPVuFRzHsFU">
@@ -388,7 +388,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 - Wuthering Waves: ©KURO GAMES. ALL RIGHTS RESERVED.
 - Stellar Blade: ©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
 - SAND LAND: ©Bird Studio/Shueisha ©Bandai Namco Entertainment Inc.
-- Toraera / Albee (official): ©MIXI
+- Toraera / Albee: ©MIXI
 - Princess Peach: Showtime!: ©Nintendo
 - Persona 3 Reload: ©ATLUS ©SEGA All rights reserved.
 - Jujutsu Kaisen: Cursed Clash: ©Gege Akutami/Shueisha, JUJUTSU KAISEN Project ©Bandai Namco Entertainment Inc.

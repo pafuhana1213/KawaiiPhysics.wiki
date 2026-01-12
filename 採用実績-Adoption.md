@@ -142,8 +142,8 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <td align="center">
 <a href="https://www.youtube.com/watch?v=GIbbEzX96NQ">
 <img src="https://img.youtube.com/vi/GIbbEzX96NQ/mqdefault.jpg" width="280"><br>
-<b>とらえら / あるびぃ(official)</b></a><br>
-<sub>モンスターストライク</sub>
+<b>とらえら / あるびぃ</b></a><br>
+<sub>MIXI</sub>
 </td>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=ZPVuFRzHsFU">
@@ -388,7 +388,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 - 鳴潮 (Wuthering Waves): ©KURO GAMES. ALL RIGHTS RESERVED.
 - Stellar Blade: ©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
 - SAND LAND: ©バード・スタジオ／集英社 ©Bandai Namco Entertainment Inc.
-- とらえら / あるびぃ(official): ©MIXI
+- とらえら / あるびぃ: ©MIXI
 - プリンセスピーチ Showtime!: ©Nintendo
 - ペルソナ3 リロード: ©ATLUS ©SEGA All rights reserved.
 - 呪術廻戦 戦華双乱: ©芥見下々／集英社・呪術廻戦製作委員会 ©2021「劇場版 呪術廻戦 0」製作委員会 ©芥見下々／集英社 ©Bandai Namco Entertainment Inc.
