@@ -26,8 +26,10 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <sub>SQUARE ENIX</sub>
 </td>
 <td align="center" width="33%">
+&nbsp;
 </td>
 <td align="center" width="33%">
+&nbsp;
 </td>
 </tr>
 </table>
@@ -352,8 +354,10 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <sub>SQUARE ENIX</sub>
 </td>
 <td align="center" width="33%">
+&nbsp;
 </td>
 <td align="center" width="33%">
+&nbsp;
 </td>
 </tr>
 </table>
