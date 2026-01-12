@@ -427,6 +427,10 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 ---
 
+※ 各年内の作品は発売日順に掲載しています。
+
+---
+
 ## リンク
 
 - [#KawaiiPhysics (Twitter/X)](https://twitter.com/search?q=%23kawaiiphysics)

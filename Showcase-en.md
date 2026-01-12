@@ -427,6 +427,10 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ---
 
+*Titles are listed in release date order within each year.*
+
+---
+
 ## Links
 
 - [#KawaiiPhysics (Twitter/X)](https://twitter.com/search?q=%23kawaiiphysics)
