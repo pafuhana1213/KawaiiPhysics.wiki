@@ -17,7 +17,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 ## 2026
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
@@ -36,7 +36,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 ## 2025
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=Ks_Uxuhz6nc">
@@ -95,7 +95,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 ## 2024
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=O56vQEZ_j8w">
@@ -178,7 +178,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 ## 2023
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=pKKFK-luWOw">
@@ -237,7 +237,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 ## 2022
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=lnxdSgrfIFo">
@@ -296,7 +296,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 ## 2021
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=VZ4pd8huTzk">
@@ -343,7 +343,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 ## 2020
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=_sQhI6W1Vpo">

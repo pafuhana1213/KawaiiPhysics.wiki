@@ -17,7 +17,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2026
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
@@ -36,7 +36,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2025
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=Ks_Uxuhz6nc">
@@ -95,7 +95,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2024
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=O56vQEZ_j8w">
@@ -178,7 +178,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2023
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=pKKFK-luWOw">
@@ -237,7 +237,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2022
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=lnxdSgrfIFo">
@@ -296,7 +296,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2021
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=VZ4pd8huTzk">
@@ -343,7 +343,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 
 ## 2020
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=_sQhI6W1Vpo">
