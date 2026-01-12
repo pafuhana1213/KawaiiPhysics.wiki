@@ -132,6 +132,10 @@ KawaiiPhysicsは**35作品以上**の商用タイトルで採用されていま�
 <sub>Bandai Namco Entertainment</sub>
 </td>
 <td align="center">
+<a href="https://www.youtube.com/watch?v=GIbbEzX96NQ">
+<img src="https://img.youtube.com/vi/GIbbEzX96NQ/mqdefault.jpg" width="280"><br>
+<b>とらえら / あるびぃ(official)</b></a><br>
+<sub>モンスターストライク</sub>
 </td>
 </tr>
 </table>
@@ -321,6 +325,7 @@ KawaiiPhysicsは**35作品以上**の商用タイトルで採用されていま�
 - プリンセスピーチ Showtime!: ©Nintendo
 - ペルソナ3 リロード: ©ATLUS ©SEGA All rights reserved.
 - 呪術廻戦 戦華双乱: ©芥見下々／集英社・呪術廻戦製作委員会 ©2021「劇場版 呪術廻戦 0」製作委員会 ©芥見下々／集英社 ©Bandai Namco Entertainment Inc.
+- とらえら / あるびぃ(official): ©MIXI
 
 ### 2023
 - TEKKEN 8: TEKKEN™8 & ©Bandai Namco Entertainment Inc.

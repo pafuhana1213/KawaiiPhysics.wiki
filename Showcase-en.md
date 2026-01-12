@@ -132,6 +132,10 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <sub>Bandai Namco Entertainment</sub>
 </td>
 <td align="center">
+<a href="https://www.youtube.com/watch?v=GIbbEzX96NQ">
+<img src="https://img.youtube.com/vi/GIbbEzX96NQ/mqdefault.jpg" width="280"><br>
+<b>Toraera / Albee (official)</b></a><br>
+<sub>Monster Strike</sub>
 </td>
 </tr>
 </table>
@@ -321,6 +325,7 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 - Princess Peach: Showtime!: ©Nintendo
 - Persona 3 Reload: ©ATLUS ©SEGA All rights reserved.
 - Jujutsu Kaisen: Cursed Clash: ©Gege Akutami/Shueisha, JUJUTSU KAISEN Project ©Bandai Namco Entertainment Inc.
+- Toraera / Albee (official): ©MIXI
 
 ### 2023
 - TEKKEN 8: TEKKEN™8 & ©Bandai Namco Entertainment Inc.

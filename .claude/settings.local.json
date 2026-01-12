@@ -11,7 +11,8 @@
       "WebFetch(domain:cgworld.jp)",
       "WebFetch(domain:deepwiki.com)",
       "WebFetch(domain:raw.githubusercontent.com)",
-      "Bash(git pull:*)"
+      "Bash(git pull:*)",
+      "WebFetch(domain:www.youtube.com)"
     ]
   }
 }
