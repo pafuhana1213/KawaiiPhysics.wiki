@@ -26,10 +26,10 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <sub>SQUARE ENIX</sub>
 </td>
 <td align="center" width="33%">
-<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" border="0">
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" style="border:none;outline:none;">
 </td>
 <td align="center" width="33%">
-<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" border="0">
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" style="border:none;outline:none;">
 </td>
 </tr>
 </table>
@@ -354,10 +354,10 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <sub>SQUARE ENIX</sub>
 </td>
 <td align="center" width="33%">
-<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" border="0">
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" style="border:none;outline:none;">
 </td>
 <td align="center" width="33%">
-<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" border="0">
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" style="border:none;outline:none;">
 </td>
 </tr>
 </table>
