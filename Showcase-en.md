@@ -21,50 +21,50 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=45eAlLDQA6I">
-<img src="https://img.youtube.com/vi/45eAlLDQA6I/mqdefault.jpg" width="280"><br>
-<b>Ninja Gaiden 2 Black</b></a><br>
-<sub>Team NINJA / KOEI TECMO</sub>
+<a href="https://www.youtube.com/watch?v=Ks_Uxuhz6nc">
+<img src="https://img.youtube.com/vi/Ks_Uxuhz6nc/mqdefault.jpg" width="280"><br>
+<b>Sonic Racing: CrossWorlds</b></a><br>
+<sub>SEGA</sub>
 </td>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=0OqTeE3y1x0">
+<img src="https://img.youtube.com/vi/0OqTeE3y1x0/mqdefault.jpg" width="280"><br>
+<b>SILENT HILL f</b></a><br>
+<sub>KONAMI</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=6WuqxGg0yek">
+<img src="https://img.youtube.com/vi/6WuqxGg0yek/mqdefault.jpg" width="280"><br>
+<b>METAL GEAR SOLID Δ: SNAKE EATER</b></a><br>
+<sub>KONAMI</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
 <a href="https://www.youtube.com/watch?v=uBBsQiifm5w">
 <img src="https://img.youtube.com/vi/uBBsQiifm5w/mqdefault.jpg" width="280"><br>
 <b>Fatal Fury: City of the Wolves</b></a><br>
 <sub>SNK CORPORATION</sub>
 </td>
-<td align="center" width="33%">
+<td align="center">
 <a href="https://www.youtube.com/watch?v=XJZ-VX4QSw8">
 <img src="https://img.youtube.com/vi/XJZ-VX4QSw8/mqdefault.jpg" width="280"><br>
 <b>Dolls Nest</b></a><br>
 <sub>Nitroplus</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=ejgW-upPMgk">
 <img src="https://img.youtube.com/vi/ejgW-upPMgk/mqdefault.jpg" width="280"><br>
 <b>Clair Obscur: Expedition 33</b></a><br>
 <sub>Sandfall Interactive / Kepler Interactive</sub>
 </td>
-<td align="center">
-<a href="https://www.youtube.com/watch?v=6WuqxGg0yek">
-<img src="https://img.youtube.com/vi/6WuqxGg0yek/mqdefault.jpg" width="280"><br>
-<b>METAL GEAR SOLID Δ: SNAKE EATER</b></a><br>
-<sub>KONAMI</sub>
-</td>
-<td align="center">
-<a href="https://www.youtube.com/watch?v=0OqTeE3y1x0">
-<img src="https://img.youtube.com/vi/0OqTeE3y1x0/mqdefault.jpg" width="280"><br>
-<b>SILENT HILL f</b></a><br>
-<sub>KONAMI</sub>
-</td>
 </tr>
 <tr>
 <td align="center">
-<a href="https://www.youtube.com/watch?v=Ks_Uxuhz6nc">
-<img src="https://img.youtube.com/vi/Ks_Uxuhz6nc/mqdefault.jpg" width="280"><br>
-<b>Sonic Racing: CrossWorlds</b></a><br>
-<sub>SEGA</sub>
+<a href="https://www.youtube.com/watch?v=45eAlLDQA6I">
+<img src="https://img.youtube.com/vi/45eAlLDQA6I/mqdefault.jpg" width="280"><br>
+<b>Ninja Gaiden 2 Black</b></a><br>
+<sub>Team NINJA / KOEI TECMO</sub>
 </td>
 <td align="center">
 </td>
@@ -112,13 +112,19 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <sub>Bandai Namco Entertainment</sub>
 </td>
 <td align="center">
+<a href="https://www.youtube.com/watch?v=GIbbEzX96NQ">
+<img src="https://img.youtube.com/vi/GIbbEzX96NQ/mqdefault.jpg" width="280"><br>
+<b>Toraera / Albee (official)</b></a><br>
+<sub>Monster Strike</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
 <a href="https://www.youtube.com/watch?v=ZPVuFRzHsFU">
 <img src="https://img.youtube.com/vi/ZPVuFRzHsFU/mqdefault.jpg" width="280"><br>
 <b>Princess Peach: Showtime!</b></a><br>
 <sub>Nintendo</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=yQBy6JXQ78U">
 <img src="https://img.youtube.com/vi/yQBy6JXQ78U/mqdefault.jpg" width="280"><br>
@@ -131,11 +137,17 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <b>Jujutsu Kaisen: Cursed Clash</b></a><br>
 <sub>Bandai Namco Entertainment</sub>
 </td>
+</tr>
+<tr>
 <td align="center">
-<a href="https://www.youtube.com/watch?v=GIbbEzX96NQ">
-<img src="https://img.youtube.com/vi/GIbbEzX96NQ/mqdefault.jpg" width="280"><br>
-<b>Toraera / Albee (official)</b></a><br>
-<sub>Monster Strike</sub>
+<a href="https://www.youtube.com/watch?v=uspZCOUWfRY">
+<img src="https://img.youtube.com/vi/uspZCOUWfRY/mqdefault.jpg" width="280"><br>
+<b>TEKKEN 8</b></a><br>
+<sub>Bandai Namco Entertainment</sub>
+</td>
+<td align="center">
+</td>
+<td align="center">
 </td>
 </tr>
 </table>
@@ -147,16 +159,16 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=uspZCOUWfRY">
-<img src="https://img.youtube.com/vi/uspZCOUWfRY/mqdefault.jpg" width="280"><br>
-<b>TEKKEN 8</b></a><br>
-<sub>Bandai Namco Entertainment</sub>
-</td>
-<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=pKKFK-luWOw">
 <img src="https://img.youtube.com/vi/pKKFK-luWOw/mqdefault.jpg" width="280"><br>
 <b>Granblue Fantasy Versus: Rising</b></a><br>
 <sub>Cygames / ARC SYSTEM WORKS</sub>
+</td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=alvGKkvz-a8">
+<img src="https://img.youtube.com/vi/alvGKkvz-a8/mqdefault.jpg" width="280"><br>
+<b>FREDERICA</b></a><br>
+<sub>Marvelous</sub>
 </td>
 <td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=kXZoKdr-xeo">
@@ -167,36 +179,32 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 </tr>
 <tr>
 <td align="center">
-<a href="https://www.youtube.com/watch?v=RGI05R8P_0Y">
-<img src="https://img.youtube.com/vi/RGI05R8P_0Y/mqdefault.jpg" width="280"><br>
-<b>Master Detective Archives: RAIN CODE</b></a><br>
-<sub>Spike Chunsoft</sub>
-</td>
-<td align="center">
 <a href="https://www.youtube.com/watch?v=3Ofz97sZ6ZI">
 <img src="https://img.youtube.com/vi/3Ofz97sZ6ZI/mqdefault.jpg" width="280"><br>
 <b>Natsu-Mon! 20th Century Summer Kid</b></a><br>
 <sub>Spike Chunsoft</sub>
 </td>
 <td align="center">
-<a href="https://www.youtube.com/watch?v=alvGKkvz-a8">
-<img src="https://img.youtube.com/vi/alvGKkvz-a8/mqdefault.jpg" width="280"><br>
-<b>FREDERICA</b></a><br>
-<sub>Marvelous</sub>
+<a href="https://www.youtube.com/watch?v=RGI05R8P_0Y">
+<img src="https://img.youtube.com/vi/RGI05R8P_0Y/mqdefault.jpg" width="280"><br>
+<b>Master Detective Archives: RAIN CODE</b></a><br>
+<sub>Spike Chunsoft</sub>
+</td>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=xtzsuQgSPsU">
+<img src="https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg" width="280"><br>
+<b>BLUE PROTOCOL</b></a><br>
+<sub>Bandai Namco Online / Bandai Namco Studios</sub>
 </td>
 </tr>
 <tr>
-<td align="center">
-<a href="https://www.youtube.com/watch?v=hMkJWe4nlIQ">
-<img src="https://img.youtube.com/vi/hMkJWe4nlIQ/mqdefault.jpg" width="280"><br>
-<b>Tower of Fantasy</b></a><br>
-<sub>Hotta Studio / Proxima Beta</sub>
-</td>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=jHP8bx_IXPQ">
 <img src="https://img.youtube.com/vi/jHP8bx_IXPQ/mqdefault.jpg" width="280"><br>
 <b>NANASHI Sing up vol.1</b></a><br>
 <sub>774inc.</sub>
+</td>
+<td align="center">
 </td>
 <td align="center">
 </td>
@@ -210,12 +218,6 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=VVrjFY7bfn0">
-<img src="https://img.youtube.com/vi/VVrjFY7bfn0/mqdefault.jpg" width="280"><br>
-<b>THE KING OF FIGHTERS XV</b></a><br>
-<sub>SNK CORPORATION</sub>
-</td>
-<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=jGrBvKF8xGw">
 <img src="https://img.youtube.com/vi/jGrBvKF8xGw/mqdefault.jpg" width="280"><br>
 <b>HARVESTELLA</b></a><br>
@@ -227,15 +229,25 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <b>The DioField Chronicle</b></a><br>
 <sub>SQUARE ENIX</sub>
 </td>
+<td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=hMkJWe4nlIQ">
+<img src="https://img.youtube.com/vi/hMkJWe4nlIQ/mqdefault.jpg" width="280"><br>
+<b>Tower of Fantasy</b></a><br>
+<sub>Hotta Studio / Proxima Beta</sub>
+</td>
 </tr>
 <tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=VVrjFY7bfn0">
+<img src="https://img.youtube.com/vi/VVrjFY7bfn0/mqdefault.jpg" width="280"><br>
+<b>THE KING OF FIGHTERS XV</b></a><br>
+<sub>SNK CORPORATION</sub>
+</td>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=pyXh2WjCkJA">
 <img src="https://img.youtube.com/vi/pyXh2WjCkJA/mqdefault.jpg" width="280"><br>
 <b>Bravely Default: Brilliant Lights</b></a><br>
 <sub>SQUARE ENIX</sub>
-</td>
-<td align="center">
 </td>
 <td align="center">
 </td>
@@ -249,9 +261,9 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=MX1-vxefI6I">
-<img src="https://img.youtube.com/vi/MX1-vxefI6I/mqdefault.jpg" width="280"><br>
-<b>BRAVELY DEFAULT II</b></a><br>
+<a href="https://www.youtube.com/watch?v=VZ4pd8huTzk">
+<img src="https://img.youtube.com/vi/VZ4pd8huTzk/mqdefault.jpg" width="280"><br>
+<b>FINAL FANTASY VII THE FIRST SOLDIER</b></a><br>
 <sub>SQUARE ENIX</sub>
 </td>
 <td align="center" width="33%">
@@ -261,18 +273,18 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <sub>ATLUS / SEGA</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=VZ4pd8huTzk">
-<img src="https://img.youtube.com/vi/VZ4pd8huTzk/mqdefault.jpg" width="280"><br>
-<b>FINAL FANTASY VII THE FIRST SOLDIER</b></a><br>
-<sub>SQUARE ENIX</sub>
-</td>
-</tr>
-<tr>
-<td align="center">
 <a href="https://www.youtube.com/watch?v=aTWgYghqaF8">
 <img src="https://img.youtube.com/vi/aTWgYghqaF8/mqdefault.jpg" width="280"><br>
 <b>No More Heroes III</b></a><br>
 <sub>Marvelous / Grasshopper Manufacture</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=xWC2d0ZrOk4">
+<img src="https://img.youtube.com/vi/xWC2d0ZrOk4/mqdefault.jpg" width="280"><br>
+<b>SCARLET NEXUS</b></a><br>
+<sub>Bandai Namco Entertainment</sub>
 </td>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=fngwHf3aIGg">
@@ -281,10 +293,10 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <sub>FURYU Corporation</sub>
 </td>
 <td align="center">
-<a href="https://www.youtube.com/watch?v=xWC2d0ZrOk4">
-<img src="https://img.youtube.com/vi/xWC2d0ZrOk4/mqdefault.jpg" width="280"><br>
-<b>SCARLET NEXUS</b></a><br>
-<sub>Bandai Namco Entertainment</sub>
+<a href="https://www.youtube.com/watch?v=MX1-vxefI6I">
+<img src="https://img.youtube.com/vi/MX1-vxefI6I/mqdefault.jpg" width="280"><br>
+<b>BRAVELY DEFAULT II</b></a><br>
+<sub>SQUARE ENIX</sub>
 </td>
 </tr>
 </table>
@@ -295,7 +307,7 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 | | | |
 |:---:|:---:|:---:|
-| [![](https://img.youtube.com/vi/xtzsuQgSPsU/mqdefault.jpg)](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br>[**BLUE PROTOCOL**](https://www.youtube.com/watch?v=xtzsuQgSPsU)<br><sub>Bandai Namco Online / Bandai Namco Studios</sub> | [![](https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br>[**Trials of Mana**](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br><sub>SQUARE ENIX</sub> | |
+| [![](https://img.youtube.com/vi/_sQhI6W1Vpo/mqdefault.jpg)](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br>[**Trials of Mana**](https://www.youtube.com/watch?v=_sQhI6W1Vpo)<br><sub>SQUARE ENIX</sub> | | |
 
 ---
 
@@ -308,13 +320,13 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 - DRAGON QUEST VII Reimagined: © SQUARE ENIX
 
 ### 2025
-- Ninja Gaiden 2 Black: ©KOEI TECMO GAMES. All rights reserved.
+- Sonic Racing: CrossWorlds: ©SEGA. All rights reserved.
+- SILENT HILL f: ©Konami Digital Entertainment
+- METAL GEAR SOLID Δ: SNAKE EATER: ©Konami Digital Entertainment
 - Fatal Fury: City of the Wolves: © SNK CORPORATION ALL RIGHTS RESERVED.
 - Dolls Nest: ©Nitroplus
 - Clair Obscur: Expedition 33: ©2025 Sandfall Interactive SAS - Published by Kepler Interactive Limited.
-- METAL GEAR SOLID Δ: SNAKE EATER: ©Konami Digital Entertainment
-- SILENT HILL f: ©Konami Digital Entertainment
-- Sonic Racing: CrossWorlds: ©SEGA. All rights reserved.
+- Ninja Gaiden 2 Black: ©KOEI TECMO GAMES. All rights reserved.
 
 ### 2024
 - Romancing SaGa 2: Revenge of the Seven: © SQUARE ENIX
@@ -322,37 +334,37 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 - Wuthering Waves: ©KURO GAMES. ALL RIGHTS RESERVED.
 - Stellar Blade: ©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
 - SAND LAND: ©Bird Studio/Shueisha ©Bandai Namco Entertainment Inc.
+- Toraera / Albee (official): ©MIXI
 - Princess Peach: Showtime!: ©Nintendo
 - Persona 3 Reload: ©ATLUS ©SEGA All rights reserved.
 - Jujutsu Kaisen: Cursed Clash: ©Gege Akutami/Shueisha, JUJUTSU KAISEN Project ©Bandai Namco Entertainment Inc.
-- Toraera / Albee (official): ©MIXI
+- TEKKEN 8: TEKKEN™8 & ©Bandai Namco Entertainment Inc.
 
 ### 2023
-- TEKKEN 8: TEKKEN™8 & ©Bandai Namco Entertainment Inc.
 - Granblue Fantasy Versus: Rising: ©Cygames, Inc. Developed by ARC SYSTEM WORKS
-- Lies of P: © NEOWIZ. All Rights Reserved.
-- Master Detective Archives: RAIN CODE: ©Spike Chunsoft Co., Ltd. All Rights Reserved.
-- Natsu-Mon!: ©2023 TOYBOX Inc./Millennium Kitchen Co., Ltd
 - FREDERICA: ©2023 Marvelous Inc.
-- Tower of Fantasy: ©2023 Proxima Beta Pte. Ltd. All rights reserved. ©Hotta Studio. All Rights Reserved.
+- Lies of P: © NEOWIZ. All Rights Reserved.
+- Natsu-Mon!: ©2023 TOYBOX Inc./Millennium Kitchen Co., Ltd
+- Master Detective Archives: RAIN CODE: ©Spike Chunsoft Co., Ltd. All Rights Reserved.
+- BLUE PROTOCOL: ©BANDAI NAMCO Online Inc. ©BANDAI NAMCO Studios Inc.
 - NANASHI Sing up vol.1: ©774inc.
 
 ### 2022
-- THE KING OF FIGHTERS XV: ©SNK CORPORATION ALL RIGHTS RESERVED.
 - HARVESTELLA: © 2022 SQUARE ENIX CO., LTD. All Rights Reserved.
 - The DioField Chronicle: © 2022 SQUARE ENIX CO., LTD. All Rights Reserved. © Silvertone, Inc.
+- Tower of Fantasy: ©2022 Proxima Beta Pte. Ltd. All rights reserved. ©Hotta Studio. All Rights Reserved.
+- THE KING OF FIGHTERS XV: ©SNK CORPORATION ALL RIGHTS RESERVED.
 - Bravely Default: Brilliant Lights: ©2022 SQUARE ENIX CO., LTD. All Rights Reserved.
 
 ### 2021
-- BRAVELY DEFAULT II: © SQUARE ENIX
-- Shin Megami Tensei V: ©ATLUS ©SEGA All rights reserved.
 - FINAL FANTASY VII THE FIRST SOLDIER: ©1997, 2021 SQUARE ENIX CO., LTD. All Rights Reserved.
+- Shin Megami Tensei V: ©ATLUS ©SEGA All rights reserved.
 - No More Heroes III: ©Marvelous Inc. Developed by Grasshopper Manufacture Inc.
-- Caligula 2: © FURYU Corporation.
 - SCARLET NEXUS: SCARLET NEXUS & ©BANDAI NAMCO Entertainment Inc.
+- Caligula 2: © FURYU Corporation.
+- BRAVELY DEFAULT II: © SQUARE ENIX
 
 ### 2020
-- BLUE PROTOCOL: ©BANDAI NAMCO Online Inc. ©BANDAI NAMCO Studios Inc.
 - Trials of Mana: © 1995, 2020 SQUARE ENIX CO.,LTD. All Rights Reserved.
 
 </details>
