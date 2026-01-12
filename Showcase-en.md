@@ -6,9 +6,9 @@ KawaiiPhysics is used in many amazing projects!
 
 We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics)!
 
-> **We're looking for adoption reports!**
+> **A small favor**
 >
-> It's difficult for us to track all projects using KawaiiPhysics. If you've used it in your project, or spotted it in a game's license credits, please let us know!
+> We can't keep up with every release, so if you've used KawaiiPhysics in your project, we'd love to hear about it! Even if you're not a developer, let us know if you spot it in a game's license credits.
 >
 > - [Report via GitHub Discussions](https://github.com/pafuhana1213/KawaiiPhysics/discussions/65)
 > - [Report via Google Form](https://docs.google.com/forms/d/e/1FAIpQLSch6P1V9F0g2Ff_mD-NliharAEy_1emFGMkKZAXytFaLsQKJg/viewform?usp=send_form)

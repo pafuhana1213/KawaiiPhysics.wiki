@@ -6,9 +6,9 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 
 [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics) であなたの作品も見せてもらえると嬉しいです！
 
-> **採用情報を募集しています！**
+> **採用情報についてお願い**
 >
-> すべての作品をチェックすることが難しいため、採用情報をお寄せいただけると嬉しいです。開発者の方はもちろん、ゲームのライセンス表記などで見かけた方もぜひご連絡ください。
+> すべての作品を追いきれないので、もし採用していただけたら教えてもらえると嬉しいです！開発者の方でなくても、ゲームのライセンス表記などで見かけたらぜひ教えてください。
 >
 > - [GitHub Discussions で報告](https://github.com/pafuhana1213/KawaiiPhysics/discussions/65)
 > - [Google フォームで報告](https://docs.google.com/forms/d/e/1FAIpQLSch6P1V9F0g2Ff_mD-NliharAEy_1emFGMkKZAXytFaLsQKJg/viewform?usp=send_form)
