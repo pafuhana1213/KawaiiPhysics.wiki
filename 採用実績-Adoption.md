@@ -26,10 +26,10 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <sub>SQUARE ENIX</sub>
 </td>
 <td align="center" width="33%">
-<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157">
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" border="0">
 </td>
 <td align="center" width="33%">
-<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157">
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" border="0">
 </td>
 </tr>
 </table>
