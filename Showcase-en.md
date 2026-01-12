@@ -2,7 +2,7 @@
 
 [日本語版](%E6%8E%A1%E7%94%A8%E5%AE%9F%E7%B8%BE-Adoption)
 
-KawaiiPhysics is used in **35+ commercial titles**!
+KawaiiPhysics is used in many amazing projects!
 
 Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphysics)!
 
@@ -86,19 +86,25 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <sub>SQUARE ENIX</sub>
 </td>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=GQfduytrjNI">
+<img src="https://img.youtube.com/vi/GQfduytrjNI/mqdefault.jpg" width="280"><br>
+<b>LOLLIPOP CHAINSAW RePOP</b></a><br>
+<sub>Dragami Games</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=k7MGvDzHJ00">
 <img src="https://img.youtube.com/vi/k7MGvDzHJ00/mqdefault.jpg" width="280"><br>
 <b>VISIONS of MANA</b></a><br>
 <sub>SQUARE ENIX</sub>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center">
 <a href="https://www.youtube.com/watch?v=jeIouRAxR1E">
 <img src="https://img.youtube.com/vi/jeIouRAxR1E/mqdefault.jpg" width="280"><br>
 <b>Wuthering Waves</b></a><br>
 <sub>KURO GAMES</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=SdfD9pDXvow">
 <img src="https://img.youtube.com/vi/SdfD9pDXvow/mqdefault.jpg" width="280"><br>
@@ -111,14 +117,14 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <b>SAND LAND</b></a><br>
 <sub>Bandai Namco Entertainment</sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=GIbbEzX96NQ">
 <img src="https://img.youtube.com/vi/GIbbEzX96NQ/mqdefault.jpg" width="280"><br>
 <b>Toraera / Albee (official)</b></a><br>
 <sub>Monster Strike</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=ZPVuFRzHsFU">
 <img src="https://img.youtube.com/vi/ZPVuFRzHsFU/mqdefault.jpg" width="280"><br>
@@ -131,21 +137,19 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <b>Persona 3 Reload</b></a><br>
 <sub>ATLUS / SEGA</sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=C06OoAdE7-w">
 <img src="https://img.youtube.com/vi/C06OoAdE7-w/mqdefault.jpg" width="280"><br>
 <b>Jujutsu Kaisen: Cursed Clash</b></a><br>
 <sub>Bandai Namco Entertainment</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=uspZCOUWfRY">
 <img src="https://img.youtube.com/vi/uspZCOUWfRY/mqdefault.jpg" width="280"><br>
 <b>TEKKEN 8</b></a><br>
 <sub>Bandai Namco Entertainment</sub>
-</td>
-<td align="center">
 </td>
 <td align="center">
 </td>
@@ -218,6 +222,12 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=lnxdSgrfIFo">
+<img src="https://img.youtube.com/vi/lnxdSgrfIFo/mqdefault.jpg" width="280"><br>
+<b>DRAGON QUEST TREASURES</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=jGrBvKF8xGw">
 <img src="https://img.youtube.com/vi/jGrBvKF8xGw/mqdefault.jpg" width="280"><br>
 <b>HARVESTELLA</b></a><br>
@@ -229,25 +239,35 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 <b>The DioField Chronicle</b></a><br>
 <sub>SQUARE ENIX</sub>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.youtube.com/watch?v=8DgFrbsj7JY">
+<img src="https://img.youtube.com/vi/8DgFrbsj7JY/mqdefault.jpg" width="280"><br>
+<b>GUNDAM EVOLUTION</b></a><br>
+<sub>Bandai Namco Online</sub>
+</td>
+<td align="center">
 <a href="https://www.youtube.com/watch?v=hMkJWe4nlIQ">
 <img src="https://img.youtube.com/vi/hMkJWe4nlIQ/mqdefault.jpg" width="280"><br>
 <b>Tower of Fantasy</b></a><br>
 <sub>Hotta Studio / Proxima Beta</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=VVrjFY7bfn0">
 <img src="https://img.youtube.com/vi/VVrjFY7bfn0/mqdefault.jpg" width="280"><br>
 <b>THE KING OF FIGHTERS XV</b></a><br>
 <sub>SNK CORPORATION</sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=pyXh2WjCkJA">
 <img src="https://img.youtube.com/vi/pyXh2WjCkJA/mqdefault.jpg" width="280"><br>
 <b>Bravely Default: Brilliant Lights</b></a><br>
 <sub>SQUARE ENIX</sub>
+</td>
+<td align="center">
 </td>
 <td align="center">
 </td>
@@ -330,6 +350,7 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 
 ### 2024
 - Romancing SaGa 2: Revenge of the Seven: © SQUARE ENIX
+- LOLLIPOP CHAINSAW RePOP: ©2024 Kadokawa Games / Dragami Games
 - VISIONS of MANA: © SQUARE ENIX
 - Wuthering Waves: ©KURO GAMES. ALL RIGHTS RESERVED.
 - Stellar Blade: ©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
@@ -350,8 +371,10 @@ Share your work with [#KawaiiPhysics](https://twitter.com/search?q=%23kawaiiphys
 - NANASHI Sing up vol.1: ©774inc.
 
 ### 2022
+- DRAGON QUEST TREASURES: © 2022 ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX
 - HARVESTELLA: © 2022 SQUARE ENIX CO., LTD. All Rights Reserved.
 - The DioField Chronicle: © 2022 SQUARE ENIX CO., LTD. All Rights Reserved. © Silvertone, Inc.
+- GUNDAM EVOLUTION: ©SOTSU, SUNRISE ©SOTSU, SUNRISE, MBS
 - Tower of Fantasy: ©2022 Proxima Beta Pte. Ltd. All rights reserved. ©Hotta Studio. All Rights Reserved.
 - THE KING OF FIGHTERS XV: ©SNK CORPORATION ALL RIGHTS RESERVED.
 - Bravely Default: Brilliant Lights: ©2022 SQUARE ENIX CO., LTD. All Rights Reserved.
