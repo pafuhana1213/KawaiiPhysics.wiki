@@ -87,6 +87,10 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <sub>Team NINJA / KOEI TECMO</sub>
 </td>
 <td align="center">
+<a href="https://www.youtube.com/watch?v=x4BewvaBCmI">
+<img src="https://img.youtube.com/vi/x4BewvaBCmI/mqdefault.jpg" width="280"><br>
+<b>Full Metal Schoolgirl</b></a><br>
+<sub>YUKE'S / D3 PUBLISHER</sub>
 </td>
 <td align="center">
 </td>
@@ -380,6 +384,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 - Dolls Nest: ©Nitroplus
 - Clair Obscur: Expedition 33: ©2025 Sandfall Interactive SAS - Published by Kepler Interactive Limited.
 - Ninja Gaiden 2 Black: ©KOEI TECMO GAMES. All rights reserved.
+- Full Metal Schoolgirl: ©2025 YUKE'S ©2025 D3PUBLISHER
 
 ### 2024
 - Romancing SaGa 2: Revenge of the Seven: © SQUARE ENIX

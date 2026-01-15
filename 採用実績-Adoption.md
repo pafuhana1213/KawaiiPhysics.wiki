@@ -87,6 +87,10 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <sub>Team NINJA / KOEI TECMO</sub>
 </td>
 <td align="center">
+<a href="https://www.youtube.com/watch?v=x4BewvaBCmI">
+<img src="https://img.youtube.com/vi/x4BewvaBCmI/mqdefault.jpg" width="280"><br>
+<b>ゼンシンマシンガール</b></a><br>
+<sub>YUKE'S / D3 PUBLISHER</sub>
 </td>
 <td align="center">
 </td>
@@ -380,6 +384,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 - Dolls Nest: ©Nitroplus
 - Clair Obscur: Expedition 33: ©2025 Sandfall Interactive SAS - Published by Kepler Interactive Limited.
 - Ninja Gaiden 2 Black: ©KOEI TECMO GAMES. All rights reserved.
+- ゼンシンマシンガール: ©2025 YUKE'S ©2025 D3PUBLISHER
 
 ### 2024
 - ロマンシング サガ2 リベンジオブザセブン: © SQUARE ENIX
