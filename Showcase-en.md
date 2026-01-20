@@ -124,6 +124,12 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 </tr>
 <tr>
 <td align="center">
+<a href="https://www.youtube.com/watch?v=HUngrTK76yk">
+<img src="https://img.youtube.com/vi/HUngrTK76yk/mqdefault.jpg" width="280"><br>
+<b>Shin Megami Tensei V: Vengeance</b></a><br>
+<sub>ATLUS / SEGA</sub>
+</td>
+<td align="center">
 <a href="https://www.youtube.com/watch?v=jeIouRAxR1E">
 <img src="https://img.youtube.com/vi/jeIouRAxR1E/mqdefault.jpg" width="280"><br>
 <b>Wuthering Waves</b></a><br>
@@ -135,14 +141,14 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <b>Stellar Blade</b></a><br>
 <sub>SHIFT UP / SIE</sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=mOkfVX-eHIQ">
 <img src="https://img.youtube.com/vi/mOkfVX-eHIQ/mqdefault.jpg" width="280"><br>
 <b>SAND LAND</b></a><br>
 <sub>Bandai Namco Entertainment</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=GIbbEzX96NQ">
 <img src="https://img.youtube.com/vi/GIbbEzX96NQ/mqdefault.jpg" width="280"><br>
@@ -155,14 +161,14 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <b>Princess Peach: Showtime!</b></a><br>
 <sub>Nintendo</sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=yQBy6JXQ78U">
 <img src="https://img.youtube.com/vi/yQBy6JXQ78U/mqdefault.jpg" width="280"><br>
 <b>Persona 3 Reload</b></a><br>
 <sub>ATLUS / SEGA</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=C06OoAdE7-w">
 <img src="https://img.youtube.com/vi/C06OoAdE7-w/mqdefault.jpg" width="280"><br>
@@ -174,8 +180,6 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <img src="https://img.youtube.com/vi/uspZCOUWfRY/mqdefault.jpg" width="280"><br>
 <b>TEKKEN 8</b></a><br>
 <sub>Bandai Namco Entertainment</sub>
-</td>
-<td align="center">
 </td>
 </tr>
 </table>
@@ -390,6 +394,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 - Romancing SaGa 2: Revenge of the Seven: © SQUARE ENIX
 - LOLLIPOP CHAINSAW RePOP: ©2024 Kadokawa Games / Dragami Games
 - VISIONS of MANA: © SQUARE ENIX
+- Shin Megami Tensei V: Vengeance: ©ATLUS ©SEGA All rights reserved.
 - Wuthering Waves: ©KURO GAMES. ALL RIGHTS RESERVED.
 - Stellar Blade: ©2024 SHIFT UP Corporation. All rights reserved. Published by Sony Interactive Entertainment Inc.
 - SAND LAND: ©Bird Studio/Shueisha ©Bandai Namco Entertainment Inc.
