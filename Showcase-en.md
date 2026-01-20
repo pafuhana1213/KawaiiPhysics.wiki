@@ -124,8 +124,8 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 </tr>
 <tr>
 <td align="center">
-<a href="https://www.youtube.com/watch?v=HUngrTK76yk">
-<img src="https://img.youtube.com/vi/HUngrTK76yk/mqdefault.jpg" width="280"><br>
+<a href="https://www.youtube.com/watch?v=TZaGO8Os_fw">
+<img src="https://img.youtube.com/vi/TZaGO8Os_fw/mqdefault.jpg" width="280"><br>
 <b>Shin Megami Tensei V: Vengeance</b></a><br>
 <sub>ATLUS / SEGA</sub>
 </td>
