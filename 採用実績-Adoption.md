@@ -20,13 +20,16 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <table width="100%">
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=XP5ox8qitl0">
+<img src="https://img.youtube.com/vi/XP5ox8qitl0/mqdefault.jpg" width="280"><br>
+<b>モンギル：STAR DIVE</b></a><br>
+<sub>Netmarble</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
 <img src="https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg" width="280"><br>
 <b>ドラゴンクエストVII Reimagined</b></a><br>
 <sub>SQUARE ENIX</sub>
-</td>
-<td align="center" width="33%">
-<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" style="border:none;outline:none;">
 </td>
 <td align="center" width="33%">
 <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="280" height="157" style="border:none;outline:none;">
@@ -378,6 +381,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <summary>著作権表示一覧（クリックで展開）</summary>
 
 ### 2026
+- モンギル：STAR DIVE: © Netmarble Corp. All Rights Reserved.
 - ドラゴンクエストVII Reimagined: © SQUARE ENIX
 
 ### 2025
