@@ -20,6 +20,12 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <table width="100%">
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=Ous3BQj3kRk">
+<img src="https://img.youtube.com/vi/Ous3BQj3kRk/mqdefault.jpg" width="280"><br>
+<b>Yoshi and the Mysterious Book</b></a><br>
+<sub>Good-Feel / Nintendo</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=GlPM4ip7JZU">
 <img src="https://img.youtube.com/vi/GlPM4ip7JZU/mqdefault.jpg" width="280"><br>
 <b>NTE: Neverness to Everness</b></a><br>
@@ -31,11 +37,17 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <b>MONGIL: STAR DIVE</b></a><br>
 <sub>Netmarble</sub>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center">
 <a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
 <img src="https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg" width="280"><br>
 <b>DRAGON QUEST VII Reimagined</b></a><br>
 <sub>SQUARE ENIX</sub>
+</td>
+<td align="center">
+</td>
+<td align="center">
 </td>
 </tr>
 </table>
@@ -384,6 +396,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <summary>Copyright notices (click to expand)</summary>
 
 ### 2026
+- Yoshi and the Mysterious Book: ©Nintendo
 - NTE: Neverness to Everness: © Hotta Studio, a Perfect World company. All Rights Reserved.
 - MONGIL: STAR DIVE: © Netmarble Corp. All Rights Reserved.
 - DRAGON QUEST VII Reimagined: © SQUARE ENIX

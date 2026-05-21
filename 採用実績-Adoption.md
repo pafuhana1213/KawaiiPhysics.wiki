@@ -20,6 +20,12 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <table width="100%">
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=Ous3BQj3kRk">
+<img src="https://img.youtube.com/vi/Ous3BQj3kRk/mqdefault.jpg" width="280"><br>
+<b>ヨッシーとフカシギの図鑑</b></a><br>
+<sub>Good-Feel / Nintendo</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=GlPM4ip7JZU">
 <img src="https://img.youtube.com/vi/GlPM4ip7JZU/mqdefault.jpg" width="280"><br>
 <b>NTE: Neverness to Everness</b></a><br>
@@ -31,11 +37,17 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <b>モンギル：STAR DIVE</b></a><br>
 <sub>Netmarble</sub>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center">
 <a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
 <img src="https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg" width="280"><br>
 <b>ドラゴンクエストVII Reimagined</b></a><br>
 <sub>SQUARE ENIX</sub>
+</td>
+<td align="center">
+</td>
+<td align="center">
 </td>
 </tr>
 </table>
@@ -384,6 +396,7 @@ KawaiiPhysicsは多くの素晴らしいプロジェクトで採用されてい�
 <summary>著作権表示一覧（クリックで展開）</summary>
 
 ### 2026
+- ヨッシーとフカシギの図鑑: ©Nintendo
 - NTE: Neverness to Everness: © Hotta Studio, a Perfect World company. All Rights Reserved.
 - モンギル：STAR DIVE: © Netmarble Corp. All Rights Reserved.
 - ドラゴンクエストVII Reimagined: © SQUARE ENIX
