@@ -20,6 +20,12 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <table width="100%">
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=d3pGz7nXMxo">
+<img src="https://img.youtube.com/vi/d3pGz7nXMxo/mqdefault.jpg" width="280"><br>
+<b>DRAGON QUEST MONSTERS: The Withered World</b></a><br>
+<sub>SQUARE ENIX</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=Ous3BQj3kRk">
 <img src="https://img.youtube.com/vi/Ous3BQj3kRk/mqdefault.jpg" width="280"><br>
 <b>Yoshi and the Mysterious Book</b></a><br>
@@ -31,21 +37,19 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <b>NTE: Neverness to Everness</b></a><br>
 <sub>Hotta Studio / Perfect World Games</sub>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center">
 <a href="https://www.youtube.com/watch?v=XP5ox8qitl0">
 <img src="https://img.youtube.com/vi/XP5ox8qitl0/mqdefault.jpg" width="280"><br>
 <b>MONGIL: STAR DIVE</b></a><br>
 <sub>Netmarble</sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://www.youtube.com/watch?v=pJJdXusrAzg">
 <img src="https://img.youtube.com/vi/pJJdXusrAzg/mqdefault.jpg" width="280"><br>
 <b>DRAGON QUEST VII Reimagined</b></a><br>
 <sub>SQUARE ENIX</sub>
-</td>
-<td align="center">
 </td>
 <td align="center">
 </td>
@@ -400,6 +404,7 @@ We'd love to see your work too! Share it with [#KawaiiPhysics](https://twitter.c
 <summary>Copyright notices (click to expand)</summary>
 
 ### 2026
+- DRAGON QUEST MONSTERS: The Withered World: © ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX © SUGIYAMA KOBO
 - Yoshi and the Mysterious Book: ©Nintendo
 - NTE: Neverness to Everness: © Hotta Studio, a Perfect World company. All Rights Reserved.
 - MONGIL: STAR DIVE: © Netmarble Corp. All Rights Reserved.
