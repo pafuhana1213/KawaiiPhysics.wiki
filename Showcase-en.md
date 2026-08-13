@@ -1,3 +1,5 @@
+> 📢 **The latest documentation has moved to the [KawaiiPhysics Portal](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/adoption). This page may be outdated.**
+
 # Showcase
 
 [日本語版](%E6%8E%A1%E7%94%A8%E5%AE%9F%E7%B8%BE-Adoption)

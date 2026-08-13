@@ -1,3 +1,5 @@
+> 📢 **The latest documentation has moved to the [KawaiiPhysics Portal](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/parameters/overview). This page may be outdated.**
+
 # Parameter Reference
 
 [日本語版](Parameters)

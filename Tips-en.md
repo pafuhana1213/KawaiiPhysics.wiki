@@ -1,3 +1,5 @@
+> 📢 **The latest documentation has moved to the [KawaiiPhysics Portal](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/optimization). This page may be outdated.**
+
 # Tips
 
 [日本語版](Tips)

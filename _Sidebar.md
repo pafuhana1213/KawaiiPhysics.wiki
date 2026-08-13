@@ -1,3 +1,5 @@
+**[📘 KawaiiPhysics Portal（公式ドキュメント / Official Docs）](https://pafuhana1213.github.io/KawaiiPhysics-Portal/)**
+
 ### Language / 言語
 [日本語](Home) | [English](Home-en)
 

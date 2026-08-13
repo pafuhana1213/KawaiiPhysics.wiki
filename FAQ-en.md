@@ -1,3 +1,5 @@
+> 📢 **The latest documentation has moved to the [KawaiiPhysics Portal](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/faq). This page may be outdated.**
+
 # FAQ / Frequently Asked Questions
 
 [日本語版](FAQ)

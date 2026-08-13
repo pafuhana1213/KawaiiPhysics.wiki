@@ -1,3 +1,5 @@
+> 📢 **The latest documentation has moved to the [KawaiiPhysics Portal](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/getting-started). This page may be outdated.**
+
 # Quick Start
 
 [日本語版](Quick-Start)
