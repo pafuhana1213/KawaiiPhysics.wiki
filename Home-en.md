@@ -1,17 +1,11 @@
-> 📢 **The latest documentation has moved to the [KawaiiPhysics Portal](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/). This page may be outdated.**
+# [KawaiiPhysics Portal](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/)
 
-# KawaiiPhysics Wiki
+This page has moved to KawaiiPhysics Portal. See the following pages for the latest information.
 
-Official documentation has moved to the KawaiiPhysics Portal.
-Please use the Portal for the latest setup guides, parameter reference, FAQ, and changelog.
-
-- [Portal Top](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/)
 - [Documentation](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs)
-- [Getting Started](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/getting-started)
-- [Parameter Reference](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/parameters/overview)
+- [Quick Start](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/getting-started/quick-start)
+- [Parameters Overview](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/parameters/overview)
 - [FAQ](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/faq)
 - [Changelog](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/docs/changelog)
-- [Adoption](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/adoption)
+- [Showcase](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/adoption)
 - [Contact](https://pafuhana1213.github.io/KawaiiPhysics-Portal/en/contact)
-
-This wiki remains as legacy documentation.
